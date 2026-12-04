@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block title %}How it works{% endblock %}
+{% block content %}
+<section class="page-heading"><span class="eyebrow">A SIMPLE, ACCOUNTABLE PROCESS</span><h1>How Student Voice works</h1><p>From your first report to a documented response, each step is designed to be clear.</p></section>
+<div class="row g-4 mb-5">{% for number, title, body in [('01','Tell us what happened','Choose a category and department, explain the issue, and add evidence if useful.'),('02','Choose your privacy','Submit with your account or anonymously. Anonymous reports are not linked to your student account.'),('03','Follow the progress','Get a ticket reference, see status updates, and add information when needed.'),('04','Work toward resolution','Authorized campus staff review, assign, escalate, and record outcomes.') ] %}
+<div class="col-md-6"><article class="step-card"><span class="step-number">{{ number }}</span><h3>{{ title }}</h3><p>{{ body }}</p></article></div>{% endfor %}</div>
+<div class="callout"><i class="bi bi-info-circle"></i><div><b>Need to raise a safety concern?</b><p class="mb-0">Reports about harassment or misconduct are marked restricted and are only available to authorized staff. If you are in immediate danger, contact local emergency services or a trusted campus official.</p></div></div>
+{% endblock %}

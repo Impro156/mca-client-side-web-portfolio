@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Report submitted{% endblock %}
+{% block content %}
+<section class="success-panel"><span class="success-mark"><i class="bi bi-check-lg"></i></span><span class="eyebrow">REPORT RECEIVED</span><h1>Your voice is on its way.</h1><p>Save both values below. The tracking code is shown only once and cannot be recovered.</p><div class="tracking-values"><div><small>TICKET NUMBER</small><code>{{ ticket }}</code></div><div><small>PRIVATE TRACKING CODE</small><code>{{ tracking_code }}</code></div></div><div class="alert alert-warning text-start"><i class="bi bi-exclamation-triangle me-2"></i>Keep this tracking code somewhere safe. Anyone with both values can view report updates.</div><a class="btn btn-primary" href="{{ url_for('grievances.track') }}">Track this report</a><a class="btn btn-link" href="{{ url_for('main.privacy') }}">Understand anonymity</a></section>
+{% endblock %}

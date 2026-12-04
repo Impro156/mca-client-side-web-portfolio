@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY in your environment}
+      DATABASE_URL: sqlite:///student_voice.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./instance:/app/instance
+    command: >
+      sh -c "python -m flask --app wsgi:app db upgrade &&
+             python -m flask --app wsgi:app seed &&
+             waitress-serve --listen=0.0.0.0:8000 wsgi:app"

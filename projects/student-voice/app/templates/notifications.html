@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Notifications{% endblock %}
+{% block content %}
+<section class="page-heading"><span class="eyebrow">UPDATES</span><h1>Notifications</h1><p>Stay up to date on reports you can access.</p></section><section class="section-card">
+{% for item in notifications %}<div class="notification-row"><span class="note-icon"><i class="bi bi-bell"></i></span><div><p>{{ item.message }}</p><small>{{ item.created_at.strftime('%b %d, %Y · %H:%M') }}</small></div>{% if item.grievance_id %}<a href="{{ url_for('grievances.detail',grievance_id=item.grievance_id) }}" class="text-link ms-auto">Open</a>{% endif %}</div>{% else %}<div class="empty-state"><span><i class="bi bi-bell-slash"></i></span><h4>You’re all caught up</h4><p>New report updates will show up here.</p></div>{% endfor %}</section>
+{% endblock %}

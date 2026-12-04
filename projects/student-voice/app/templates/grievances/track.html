@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block title %}Track anonymously{% endblock %}
+{% block content %}
+<section class="auth-layout tracking-layout"><div class="auth-aside"><span class="eyebrow">PRIVATE REPORT TRACKING</span><h1>Your report.<br>Your private key.</h1><p>Enter your ticket number and private tracking code to see status and authorized updates.</p><div class="aside-quote"><i class="bi bi-incognito"></i><span>We store a one-way hash of your tracking code, not the code itself.</span></div></div><div class="auth-card"><h2>Track anonymously</h2><p class="text-muted mb-4">Use the details shown once when you submitted.</p><form method="post">{{ form.hidden_tag() }}<div class="mb-3">{{ form.ticket.label(class="form-label") }}{{ form.ticket(class="form-control",placeholder="SV-XXXXXXXXXX") }}</div><div class="mb-4">{{ form.tracking_code.label(class="form-label") }}{{ form.tracking_code(class="form-control",autocomplete="off") }}</div>{{ form.submit(class="btn btn-primary w-100 py-2") }}</form><p class="small text-muted mt-4 mb-0">Keep these values private. Anyone who knows both can view report updates.</p></div></section>
+{% endblock %}
