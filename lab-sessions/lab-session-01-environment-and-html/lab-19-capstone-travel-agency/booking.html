@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab 19 capstone: multi-page travel agency website integrating all HTML concepts.">
+  <title>Book a Trip · Wanderlust Trails</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <h1>Wanderlust Trails <small>&mdash; Travel Agency</small></h1>
+  <p><em>Explore India with us &#9992;&#65039;</em></p>
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="destinations.html">Destinations</a> |
+    <a href="packages.html">Packages</a> |
+    <a href="gallery.html">Gallery</a> |
+    <a href="booking.html">Book a Trip</a> |
+    <a href="contact.html">Contact</a>
+  </nav>
+  <hr>
+</header>
+<main>
+  <h2>Book Your Trip</h2>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Traveller details</legend>
+      <p><label for="b-name">Full name</label><br><input type="text" id="b-name" name="name" required minlength="3"></p>
+      <p><label for="b-email">Email</label><br><input type="email" id="b-email" name="email" required></p>
+      <p><label for="b-phone">Mobile</label><br><input type="tel" id="b-phone" name="mobile" required pattern="[6-9][0-9]{9}" title="10-digit mobile number"></p>
+    </fieldset>
+    <fieldset>
+      <legend>Trip details</legend>
+      <p><label for="b-dest">Destination</label><br>
+        <select id="b-dest" name="destination" required><option value="">-- Select --</option><option>Goa</option><option>Kerala</option><option>Ladakh</option><option>Jaipur</option></select></p>
+      <p><label for="b-date">Departure date</label><br><input type="date" id="b-date" name="date" required min="2026-12-01"></p>
+      <p><label for="b-people">Travellers</label><br><input type="number" id="b-people" name="travellers" min="1" max="20" value="2"></p>
+      <p>Package:
+        <label><input type="radio" name="package" value="standard" checked> Standard</label>
+        <label><input type="radio" name="package" value="premium"> Premium</label></p>
+      <p>Add-ons:
+        <label><input type="checkbox" name="addons" value="insurance"> Travel insurance</label>
+        <label><input type="checkbox" name="addons" value="pickup"> Airport pickup</label></p>
+      <p><label for="b-notes">Special requests</label><br><textarea id="b-notes" name="notes" rows="3" cols="40"></textarea></p>
+    </fieldset>
+    <p><label><input type="checkbox" name="terms" required> I agree to the terms and cancellation policy.</label></p>
+    <p><input type="submit" value="Send booking request"> <input type="reset" value="Clear"></p>
+  </form>
+</main>
+<footer>
+  <hr>
+  <p>&copy; 2026 Wanderlust Trails (fictional agency &mdash; Lab 19 capstone) &middot; Prices are illustrative.<br>
+     <a href="../index.html">Back to Lab Session 1</a></p>
+</footer>
+</body>
+</html>

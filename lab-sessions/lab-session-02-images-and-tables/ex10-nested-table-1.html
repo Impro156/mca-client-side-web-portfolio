@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 10: Nested Tables: reproduce the supplied diagram (outer 4-column table with “Row 2: Nested Table 1” and “Row 3: Nested Table 2”).">
+  <title>Nested tables — reference 1 · Lab Session 2 · Exercise 10</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.nested td { vertical-align: middle; } .nested table { margin-top: .5rem; } .ref img { border: 1px solid #ddd; height: auto; } .ref { margin: 0 0 1rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 10</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex09-hospital-patient-table.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex11-nested-table-2.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 10</p>
+      <h1 id="brief-title">Nested tables — reference 1</h1>
+      <figure class="question">
+        <blockquote><p>Nested Tables: reproduce the supplied diagram (outer 4-column table with “Row 2: Nested Table 1” and “Row 3: Nested Table 2”).</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;table&gt; inside &lt;td&gt;</code></li><li><code>rowspan</code></li><li><code>colspan</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <p><em>Built from reference diagram 1 in the Lab Session 2 document (the diagram itself is not republished here).</em></p>
+      <div class="table-scroll" role="region" aria-label="Nested table 1" tabindex="0">
+      <table class="nested">
+        <caption>Nested Tables</caption>
+        <thead>
+          <tr><th scope="col">Header column 1</th><th scope="col">Header column 2</th><th scope="col">Header column 3</th><th scope="col">Header column 4</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Row 2 - Item 1</td>
+            <td>Row 2 - Item 2</td>
+            <td rowspan="2">
+              <strong>Row 2: Nested Table 1</strong>
+              <table>
+                <tr><th scope="row">Row 1 Header</th><td>item</td></tr>
+                <tr><th scope="row">Row 2 Header</th><td>item</td></tr>
+                <tr><th scope="row">Row 2 Header</th><td>item</td></tr>
+              </table>
+            </td>
+            <td>Row 2 - Item 4<br>A second line</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Row 3: Nested Table 2</strong>
+              <table>
+                <tr><th scope="row">Row 1 Header</th><td>item</td></tr>
+                <tr><th scope="row">Row 2 Header</th><td>item</td></tr>
+              </table>
+            </td>
+            <td>Row 3 - Item 2</td>
+            <td rowspan="2">Row 3 - Item 3</td>
+          </tr>
+          <tr><td>Row 4 - Item 1</td><td>Row 4 - Item 2</td><td>Row 4 - Item 3</td></tr>
+          <tr><td colspan="4">Row 5 - Last row of outer table</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

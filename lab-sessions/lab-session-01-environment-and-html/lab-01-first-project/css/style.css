@@ -1,0 +1,9 @@
+/* Lab 1 — the stylesheet lives in its own css/ folder */
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  line-height: 1.6;
+}
+h1 { color: #0b6e4f; }

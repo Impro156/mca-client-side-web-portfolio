@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 10: Design Online Admission Form with validation attributes">
+  <title>Forms II · Lab Session 1 · Lab 10</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.demo input:user-invalid, .demo select:user-invalid, .demo textarea:user-invalid { border-color: #b42318; background: #fff4f2; } .demo input:user-valid { border-color: #0b6e4f; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 10</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-09-forms-registration.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-11-semantic-html.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 10</p>
+      <h1 id="brief-title">Forms II</h1>
+      <figure class="question">
+        <blockquote><p>Design Online Admission Form with validation attributes</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 10</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>required</code></li><li><code>pattern</code></li><li><code>min / max</code></li><li><code>minlength / maxlength</code></li><li><code>step</code></li><li><code>accept</code></li><li><code>:invalid</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" enctype="multipart/form-data" data-demo>
+        <h2>Online Admission Form &mdash; MCA 2026&ndash;27</h2>
+        <p><small>Fields marked * are required. Try submitting with wrong values to see HTML5 validation.</small></p>
+        <fieldset>
+          <legend>Applicant</legend>
+          <p class="row"><label for="ad-name">Full name *</label>
+            <input type="text" id="ad-name" name="name" required minlength="3" maxlength="50" pattern="[A-Za-z .]+" title="Letters, spaces and dots only"></p>
+          <p class="row"><label for="ad-dob">Date of birth *</label>
+            <input type="date" id="ad-dob" name="dob" required min="1980-01-01" max="2006-12-31"></p>
+          <p class="row"><label for="ad-email">Email *</label>
+            <input type="email" id="ad-email" name="email" required></p>
+          <p class="row"><label for="ad-mobile">Mobile *</label>
+            <input type="tel" id="ad-mobile" name="mobile" required pattern="[6-9][0-9]{9}" title="10 digits starting with 6-9"></p>
+          <p class="row"><label for="ad-aadhaar">Application ID *</label>
+            <input type="text" id="ad-aadhaar" name="application_id" required pattern="MCA-[0-9]{5}" placeholder="MCA-12345" title="Format MCA-12345"></p>
+        </fieldset>
+        <fieldset>
+          <legend>Qualification</legend>
+          <p class="row"><label for="ad-degree">Graduation degree *</label>
+            <select id="ad-degree" name="degree" required><option value="">-- Select --</option><option>BCA</option><option>B.Sc. (CS)</option><option>B.E./B.Tech</option><option>B.Com (with Maths)</option></select></p>
+          <p class="row"><label for="ad-pct">Percentage * (50&ndash;100)</label>
+            <input type="number" id="ad-pct" name="percentage" required min="50" max="100" step="0.01"></p>
+          <p class="row"><label for="ad-year">Year of passing *</label>
+            <input type="number" id="ad-year" name="year" required min="2015" max="2026" step="1"></p>
+          <p class="row"><label for="ad-cet">MAH-MCA-CET score</label>
+            <input type="number" id="ad-cet" name="cet_score" min="0" max="200" step="0.5"></p>
+        </fieldset>
+        <fieldset>
+          <legend>Documents</legend>
+          <p class="row"><label for="ad-photo">Photograph * (JPG/PNG)</label>
+            <input type="file" id="ad-photo" name="photo" required accept=".jpg,.jpeg,.png"></p>
+          <p class="row"><label for="ad-marks">Marksheet * (PDF)</label>
+            <input type="file" id="ad-marks" name="marksheet" required accept=".pdf"></p>
+        </fieldset>
+        <fieldset>
+          <legend>Statement of purpose</legend>
+          <label for="ad-sop">Why MCA? (50&ndash;300 characters) *</label><br>
+          <textarea id="ad-sop" name="sop" rows="4" cols="40" required minlength="50" maxlength="300"></textarea>
+        </fieldset>
+        <p><label><input type="checkbox" name="declaration" required> I declare that the information given is true. *</label></p>
+        <p><button type="submit">Submit Application</button> <button type="reset">Reset</button></p>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../assets/js/exercise.js"></script>
+</body>
+</html>

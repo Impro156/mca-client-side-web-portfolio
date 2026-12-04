@@ -1,0 +1,18 @@
+/* Practical 3 — colours and backgrounds */
+.demo .swatches { display: flex; flex-wrap: wrap; gap: .75rem; }
+.demo .sw { width: 9rem; height: 6rem; color: #fff; border-radius: 8px; padding: .5rem; font-size: .85rem; }
+.demo .sw code { background: rgba(255,255,255,.25); padding: 0 .25em; border-radius: 3px; }
+
+.demo .bg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: .75rem; }
+.demo .bg { height: 8rem; border-radius: 8px; border: 1px solid #ccc; position: relative; background-color: #e9efe9; }
+.demo .bg span { position: absolute; left: .5rem; bottom: .5rem; background: #fff; padding: .1rem .4rem; border-radius: 4px; font-size: .8rem; }
+
+.demo .bg-repeat   { background-image: url("../../../../assets/img/favicon.svg"); background-size: 32px; background-repeat: repeat; }
+.demo .bg-norepeat { background-image: url("../../../../assets/img/favicon.svg"); background-size: 48px; background-repeat: no-repeat; background-position: center; }
+.demo .bg-cover    { background: url("../../../../assets/img/nature-hills.svg") center / cover no-repeat; }
+.demo .bg-contain  { background: #1d1c1a url("../../../../assets/img/nature-hills.svg") center / contain no-repeat; }
+.demo .bg-linear   { background-image: linear-gradient(135deg, #3a4fb8, #0b6e4f); }
+.demo .bg-radial   { background-image: radial-gradient(circle at 30% 30%, #f2c14e, #b4441b 70%); }
+.demo .bg-layered  { background: linear-gradient(to top, rgba(0,0,0,.6), transparent), url("../../../../assets/img/goa-beach.svg") center / cover; }
+.demo .bg-fixed    { background: url("../../../../assets/img/nature-lake.svg") center / cover fixed; }
+.demo .note { font-size: .85rem; color: #555; }

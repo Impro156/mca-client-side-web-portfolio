@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 12: Nested table: reproduce the supplied diagram (Table 1 with a merged left cell and an inner, blue-bordered 2 × 2 Table 2).">
+  <title>Nested tables — reference 3 · Lab Session 2 · Exercise 12</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.ref img { border: 1px solid #ddd; height: auto; } .ref { margin: 0 0 1rem; }
+.demo .outer3 { border: 4px double #555; border-collapse: separate; border-spacing: 4px; margin: auto; font-family: "Times New Roman", serif; font-size: 1.15rem; }
+.demo .outer3 > tbody > tr > td { border: 3px double #555; text-align: center; vertical-align: middle; padding: .75rem 1.5rem; }
+.demo .inner3 { border: 3px double blue; border-collapse: separate; border-spacing: 3px; margin: .5rem auto 0; }
+.demo .inner3 td { border: 3px double blue; padding: .9rem 1rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 12</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex11-nested-table-2.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 12</p>
+      <h1 id="brief-title">Nested tables — reference 3</h1>
+      <figure class="question">
+        <blockquote><p>Nested table: reproduce the supplied diagram (Table 1 with a merged left cell and an inner, blue-bordered 2 × 2 Table 2).</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>nested &lt;table&gt;</code></li><li><code>rowspan</code></li><li><code>border-style: double</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <p><em>Built from reference diagram 3 in the Lab Session 2 document (the diagram itself is not republished here).</em></p>
+      <div class="table-scroll" role="region" aria-label="Nested table 3" tabindex="0">
+      <table class="outer3">
+        <tr>
+          <td>Table 1</td>
+          <td>Table 1
+            <table class="inner3">
+              <tr><td>Table 2</td><td>Table 2</td></tr>
+              <tr><td>Table 2</td><td>Table 2</td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr><td>Table 1</td><td>Table 1</td></tr>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Double borders are produced with <code>border-collapse: separate</code> and <code>border-style: double</code>; the inner table is coloured blue as in the reference.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

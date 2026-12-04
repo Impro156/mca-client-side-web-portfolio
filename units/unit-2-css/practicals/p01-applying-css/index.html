@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 1: Apply CSS to an HTML page using inline styles, an internal style sheet and an external style sheet, and observe the cascade order.">
+  <title>Three ways to apply CSS · Unit 2 · CSS · Practical 1</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+  <style>
+.demo .int { color: #0b6e4f; }
+.demo .int-box { background: #e9f6ef; border-left: 6px solid #0b6e4f; padding: .75rem 1rem; }
+.demo .clash { color: green; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 1</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../../index.html">All exercises</a> <a href="../p02-selectors/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 1</p>
+      <h1 id="brief-title">Three ways to apply CSS</h1>
+      <figure class="question">
+        <blockquote><p>Apply CSS to an HTML page using inline styles, an internal style sheet and an external style sheet, and observe the cascade order.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>style=&quot;&quot;</code></li><li><code>&lt;style&gt;</code></li><li><code>&lt;link rel=&quot;stylesheet&quot;&gt;</code></li><li><code>cascade &amp; specificity</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2 class="ext">1. External style sheet</h2>
+      <p class="ext-box">This box is styled by <code>style.css</code>, linked in the <code>&lt;head&gt;</code> with <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>. One file can style a whole website.</p>
+
+      <h2 class="int">2. Internal style sheet</h2>
+      <p class="int-box">This box is styled by a <code>&lt;style&gt;</code> element in this page&rsquo;s <code>&lt;head&gt;</code>. It only affects this page.</p>
+
+      <h2>3. Inline style</h2>
+      <p style="background: #fdecea; border-left: 6px solid #b42318; padding: .75rem 1rem;">This paragraph uses the <code>style</code> attribute. Inline styles are hard to maintain, so use them rarely.</p>
+
+      <h2>4. Which one wins?</h2>
+      <p class="clash" style="color: #b42318;">All three set this paragraph&rsquo;s colour. External says <strong>blue</strong>, internal says <strong>green</strong>, inline says <strong>red</strong> &mdash; inline wins.</p>
+      <p class="clash">Without the inline style, the internal sheet (green) wins because it is linked <em>after</em> the external one in the head.</p>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Priority for the same selector: inline &gt; internal/external (whichever comes later) &gt; browser defaults. <code>!important</code> overrides all of them and should be avoided.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

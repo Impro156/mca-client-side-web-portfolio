@@ -1,0 +1,25 @@
+/* Practical 7 — Flexbox fundamentals */
+.demo .row { display: flex; gap: .5rem; padding: .5rem; background: #f4f1e8; border-radius: 6px; margin-bottom: .5rem; }
+.demo .row > div { background: #3a4fb8; color: #fff; padding: .5rem .9rem; border-radius: 4px; font-weight: 600; }
+.demo h3 { font-size: .9rem; margin: 1rem 0 .25rem; }
+
+.demo .jc-flex-start    { justify-content: flex-start; }
+.demo .jc-center        { justify-content: center; }
+.demo .jc-flex-end      { justify-content: flex-end; }
+.demo .jc-space-between { justify-content: space-between; }
+.demo .jc-space-around  { justify-content: space-around; }
+.demo .jc-space-evenly  { justify-content: space-evenly; }
+
+.demo .tall { height: 7rem; }
+.demo .tall .big { padding: 1.5rem .9rem; }
+.demo .ai-stretch    { align-items: stretch; }
+.demo .ai-flex-start { align-items: flex-start; }
+.demo .ai-center     { align-items: center; }
+.demo .ai-flex-end   { align-items: flex-end; }
+
+.demo .col  { flex-direction: column; }
+.demo .rev  { flex-direction: row-reverse; }
+.demo .wrap { flex-wrap: wrap; gap: .75rem 1rem; }
+.demo .wrap > div { flex: 0 0 5rem; text-align: center; }
+.demo .grow > div:nth-child(1), .demo .grow > div:nth-child(3) { flex: 1; }
+.demo .grow > div:nth-child(2) { flex: 2; background: #0b6e4f; }

@@ -1,0 +1,13 @@
+/* Practical 11 — styling tables */
+.demo .t-wrap { overflow-x: auto; max-height: 22rem; border: 1px solid #e3e0d8; border-radius: 10px; }
+.demo .pretty { width: 100%; border-collapse: collapse; font-family: system-ui, sans-serif; font-size: .925rem; min-width: 36rem; }
+.demo .pretty caption { text-align: left; padding: .75rem 1rem; font-weight: 700; }
+.demo .pretty th, .demo .pretty td { border: 0; border-bottom: 1px solid #eee; padding: .6rem 1rem; }
+.demo .pretty thead th { position: sticky; top: 0; background: #1d1c1a; color: #fff; text-align: left; }
+.demo .pretty .num { text-align: right; font-variant-numeric: tabular-nums; }
+.demo .pretty tbody tr:nth-child(even) { background: #f7f5f0; }
+.demo .pretty tbody tr:hover { background: #e7f3ec; }
+.demo .pretty tfoot th, .demo .pretty tfoot td { font-weight: 700; background: #f1efe9; }
+.demo .pill { display: inline-block; padding: .1rem .6rem; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.demo .pill.ok { background: #d7f3e3; color: #0b6e4f; }
+.demo .pill.warn { background: #fde3c8; color: #8a3b12; }

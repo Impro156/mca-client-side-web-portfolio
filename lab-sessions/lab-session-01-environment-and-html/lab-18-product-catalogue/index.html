@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab 18 mini project: e-commerce product catalogue built with HTML only.">
+  <title>ShopSmart · Product Catalogue (Lab 18)</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <h1>ShopSmart &mdash; Product Catalogue</h1>
+  <p><em>Lab 18 &middot; E-commerce product catalogue built with HTML only</em></p>
+  <nav>
+    <a href="#electronics">Electronics</a> | <a href="#compare">Compare</a> | <a href="order.html">Order form</a>
+  </nav>
+  <hr>
+</header>
+<main>
+  <section id="electronics">
+    <h2>All Products</h2>
+  <article id="laptop">
+    <figure>
+      <img src="../../../assets/img/laptop.svg" alt="UltraBook 14" width="240" height="150">
+      <figcaption><strong>UltraBook 14</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Electronics</dd>
+      <dt>Price</dt><dd>&#8377;54,999 <small><del>&#8377;68,748</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>14-inch FHD display, 16 GB RAM, 512 GB SSD</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.5">4.5 / 5</meter> 4.5 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=laptop">Buy now</a></p>
+    <hr>
+  </article>
+  <article id="headphones">
+    <figure>
+      <img src="../../../assets/img/headphones.svg" alt="BassWave Wireless Headphones" width="240" height="150">
+      <figcaption><strong>BassWave Wireless Headphones</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Electronics</dd>
+      <dt>Price</dt><dd>&#8377;2,999 <small><del>&#8377;3,748</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>40 h battery, Bluetooth 5.3, foldable</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.2">4.2 / 5</meter> 4.2 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=headphones">Buy now</a></p>
+    <hr>
+  </article>
+  <article id="smartwatch">
+    <figure>
+      <img src="../../../assets/img/smartwatch.svg" alt="FitPulse Smartwatch" width="240" height="150">
+      <figcaption><strong>FitPulse Smartwatch</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Wearables</dd>
+      <dt>Price</dt><dd>&#8377;3,499 <small><del>&#8377;4,373</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>Heart-rate, SpO2, 10-day battery</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.0">4.0 / 5</meter> 4.0 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=smartwatch">Buy now</a></p>
+    <hr>
+  </article>
+  <article id="keyboard">
+    <figure>
+      <img src="../../../assets/img/keyboard.svg" alt="TypeMaster Mechanical Keyboard" width="240" height="150">
+      <figcaption><strong>TypeMaster Mechanical Keyboard</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Accessories</dd>
+      <dt>Price</dt><dd>&#8377;2,499 <small><del>&#8377;3,123</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>Blue switches, backlit, USB-C</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.4">4.4 / 5</meter> 4.4 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=keyboard">Buy now</a></p>
+    <hr>
+  </article>
+  <article id="backpack">
+    <figure>
+      <img src="../../../assets/img/backpack.svg" alt="Commuter Laptop Backpack" width="240" height="150">
+      <figcaption><strong>Commuter Laptop Backpack</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Bags</dd>
+      <dt>Price</dt><dd>&#8377;1,499 <small><del>&#8377;1,873</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>Fits 15.6-inch laptops, water resistant</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.3">4.3 / 5</meter> 4.3 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=backpack">Buy now</a></p>
+    <hr>
+  </article>
+  <article id="water-bottle">
+    <figure>
+      <img src="../../../assets/img/water-bottle.svg" alt="Steel Water Bottle 1L" width="240" height="150">
+      <figcaption><strong>Steel Water Bottle 1L</strong></figcaption>
+    </figure>
+    <dl>
+      <dt>Category</dt><dd>Lifestyle</dd>
+      <dt>Price</dt><dd>&#8377;599 <small><del>&#8377;748</del> (20% off)</small></dd>
+      <dt>Highlights</dt><dd>Double-walled, keeps drinks cold for 24 h</dd>
+      <dt>Rating</dt><dd><meter min="0" max="5" value="4.6">4.6 / 5</meter> 4.6 / 5</dd>
+    </dl>
+    <p><a href="order.html?product=water-bottle">Buy now</a></p>
+    <hr>
+  </article>
+  </section>
+  <section id="compare">
+    <h2>Compare Products</h2>
+    <table border="1">
+      <caption>Price comparison</caption>
+      <thead><tr><th scope="col">Product</th><th scope="col">Category</th><th scope="col">Price (&#8377;)</th><th scope="col">In stock</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#laptop">UltraBook 14</a></td><td>Electronics</td><td>54,999</td><td>Few left</td></tr>
+        <tr><td><a href="#headphones">BassWave Wireless Headphones</a></td><td>Electronics</td><td>2,999</td><td>Yes</td></tr>
+        <tr><td><a href="#smartwatch">FitPulse Smartwatch</a></td><td>Wearables</td><td>3,499</td><td>Yes</td></tr>
+        <tr><td><a href="#keyboard">TypeMaster Mechanical Keyboard</a></td><td>Accessories</td><td>2,499</td><td>Few left</td></tr>
+        <tr><td><a href="#backpack">Commuter Laptop Backpack</a></td><td>Bags</td><td>1,499</td><td>Yes</td></tr>
+        <tr><td><a href="#water-bottle">Steel Water Bottle 1L</a></td><td>Lifestyle</td><td>599</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Frequently Asked Questions</h2>
+    <details><summary>What is the delivery time?</summary><p>3&ndash;5 working days in metro cities.</p></details>
+    <details><summary>Can I return a product?</summary><p>Yes, within 7 days of delivery.</p></details>
+  </section>
+</main>
+<footer>
+  <hr>
+  <p>&copy; 2026 ShopSmart (fictional store for practice) &middot; Prices are illustrative &middot; <a href="../index.html">Back to Lab Session 1</a></p>
+</footer>
+</body>
+</html>

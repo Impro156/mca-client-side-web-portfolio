@@ -1,0 +1,32 @@
+/* Practical 10 — styling forms */
+.demo .nice-form { max-width: 34rem; padding: 1.5rem; border-radius: 12px; background: #fbfaf7; border: 1px solid #e3e0d8; font-family: system-ui, sans-serif; accent-color: #0b6e4f; }
+.demo .nice-form h2 { margin-top: 0; }
+.demo .field { display: flex; flex-direction: column; gap: .3rem; margin-bottom: 1rem; border: 0; padding: 0; }
+.demo .field label, .demo .field legend { font-weight: 600; font-size: .9rem; }
+.demo .field small { color: #666; font-size: .8rem; }
+.demo .two { display: flex; gap: 1rem; flex-wrap: wrap; }
+.demo .two .field { flex: 1 1 10rem; }
+
+.demo .nice-form input:not([type=checkbox]):not([type=radio]),
+.demo .nice-form select,
+.demo .nice-form textarea {
+  width: 100%;
+  padding: .6rem .75rem;
+  border: 1.5px solid #c9c4b8;
+  border-radius: 8px;
+  background: #fff;
+  transition: border-color .15s, box-shadow .15s;
+}
+.demo .nice-form :is(input, select, textarea):focus { outline: none; border-color: #3a4fb8; box-shadow: 0 0 0 3px rgba(58,79,184,.2); }
+.demo .nice-form :is(input, textarea):user-invalid { border-color: #b42318; background: #fff6f5; }
+.demo .nice-form input:user-valid:not([type=checkbox]):not([type=radio]) { border-color: #0b6e4f; }
+.demo .choice { display: inline-flex; align-items: center; gap: .4rem; margin-right: 1rem; font-weight: 400; }
+.demo .choice input { width: 1.1rem; height: 1.1rem; }
+
+.demo .actions { display: flex; gap: .75rem; margin-top: 1rem; flex-wrap: wrap; }
+.demo .nice-form button { padding: .6rem 1.4rem; border-radius: 999px; font-weight: 600; border: 2px solid #0b6e4f; cursor: pointer; transition: transform .1s, background .15s; }
+.demo .nice-form .primary { background: #0b6e4f; color: #fff; }
+.demo .nice-form .primary:hover { background: #095c42; }
+.demo .nice-form .ghost { background: transparent; color: #0b6e4f; }
+.demo .nice-form button:active { transform: translateY(1px); }
+.demo .nice-form button:disabled { background: #bbb; border-color: #bbb; cursor: not-allowed; }

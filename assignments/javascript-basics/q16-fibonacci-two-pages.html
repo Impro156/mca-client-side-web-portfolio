@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q16: Create two HTML pages. When the user clicks the Show button on the first page, display the first 10 terms of the Fibonacci series in a text ">
+  <title>Fibonacci across two pages · JavaScript Basics · Q16</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q16</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q15-setinterval-clearinterval.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q17-dropdown-append-max-ten.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q16</p>
+      <h1 id="brief-title">Fibonacci across two pages</h1>
+      <figure class="question">
+        <blockquote><p>Create two HTML pages. When the user clicks the Show button on the first page, display the first 10 terms of the Fibonacci series in a text box on the second page. Provide a Back button to return to the first page.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 16</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>multiple pages</code></li><li><code>URLSearchParams</code></li><li><code>history.back()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Page 1</h2>
+      <p>Click <strong>Show</strong> to open page 2, which displays the first 10 Fibonacci terms in a text box.</p>
+      <form action="q16-fibonacci-page-2.html" method="get" id="fib-form">
+        <input type="hidden" name="terms" id="terms" value="10">
+        <button type="submit">Show</button>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Page 1 sends <code>terms=10</code> in the URL. Page 2 reads it with <code>URLSearchParams</code>, generates the series and writes it into a text box. Its Back button returns here.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q16-fibonacci-page-1.js"></script>
+</body>
+</html>

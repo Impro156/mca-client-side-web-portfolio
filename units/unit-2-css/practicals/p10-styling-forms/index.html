@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 10: Style an HTML form: labels, inputs, focus states, validation states, custom checkboxes/radios, select boxes and buttons.">
+  <title>Styling forms and buttons · Unit 2 · CSS · Practical 10</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 10</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p09-responsive-media-queries/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p11-styling-tables/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 10</p>
+      <h1 id="brief-title">Styling forms and buttons</h1>
+      <figure class="question">
+        <blockquote><p>Style an HTML form: labels, inputs, focus states, validation states, custom checkboxes/radios, select boxes and buttons.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>:focus-visible</code></li><li><code>:user-invalid</code></li><li><code>accent-color</code></li><li><code>appearance</code></li><li><code>button states</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form class="nice-form" action="#" method="post" data-demo>
+        <h2>Workshop Registration</h2>
+        <div class="field"><label for="nf-name">Full name</label><input id="nf-name" name="name" type="text" required placeholder="Priya Kulkarni"></div>
+        <div class="field"><label for="nf-email">Email</label><input id="nf-email" name="email" type="email" required placeholder="priya@example.com"><small>We will send the joining link here.</small></div>
+        <div class="two">
+          <div class="field"><label for="nf-course">Course</label>
+            <select id="nf-course" name="course"><option>MCA</option><option>MBA</option><option>BCA</option></select></div>
+          <div class="field"><label for="nf-year">Year</label><input id="nf-year" name="year" type="number" min="1" max="3" value="1"></div>
+        </div>
+        <fieldset class="field"><legend>Session</legend>
+          <label class="choice"><input type="radio" name="session" value="morning" checked> Morning</label>
+          <label class="choice"><input type="radio" name="session" value="evening"> Evening</label>
+        </fieldset>
+        <div class="field"><label for="nf-notes">Questions for the speaker</label><textarea id="nf-notes" name="notes" rows="3"></textarea></div>
+        <label class="choice"><input type="checkbox" name="agree" required> I agree to receive workshop emails</label>
+        <div class="actions"><button type="submit" class="primary">Register</button><button type="reset" class="ghost">Clear</button><button type="button" class="primary" disabled>Disabled</button></div>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../../assets/js/exercise.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+/* Practical 6 — flow and positioning */
+.demo .blk { background: #c7e7d6; margin: .25rem 0; padding: .25rem .5rem; }
+.demo .inl { background: #fde3c8; width: 400px; padding: .25rem; }
+.demo .ib  { display: inline-block; width: 12rem; background: #dfe4fa; padding: .25rem .5rem; margin: .25rem 0; }
+
+.demo .stage { position: relative; height: 13rem; border: 2px dashed #999; padding: .5rem; margin-bottom: 1rem; }
+.demo .box { width: 14rem; padding: .5rem; margin-bottom: .5rem; border-radius: 6px; font-size: .85rem; }
+.demo .static   { position: static; background: #eee; }
+.demo .relative { position: relative; top: 10px; left: 40px; background: #dfe4fa; }
+.demo .absolute { position: absolute; top: 10px; right: 10px; background: #fde3c8; }
+.demo .badge { position: absolute; bottom: -12px; left: -12px; background: #b42318; color: #fff; font-weight: 700; padding: .25rem .5rem; border-radius: 999px; transform: rotate(-8deg); }
+
+.demo .stack { position: relative; height: 9rem; }
+.demo .card { position: absolute; width: 10rem; height: 6rem; padding: .5rem; border-radius: 8px; color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,.2); }
+.demo .z1 { left: 0;   top: 0;   background: #3a4fb8; z-index: 1; }
+.demo .z3 { left: 4rem; top: 1.5rem; background: #b4441b; z-index: 3; }
+.demo .z2 { left: 8rem; top: 3rem; background: #0b6e4f; z-index: 2; }
+
+.demo .scroller { height: 11rem; overflow-y: auto; border: 1px solid #ccc; border-radius: 6px; }
+.demo .scroller p { margin: 0; padding: .4rem 1rem; border-bottom: 1px solid #eee; }
+.demo .sticky { position: sticky; top: 0; margin: 0; padding: .25rem 1rem; background: #1d1c1a; color: #fff; font-size: 1rem; }
+
+.demo .to-top { position: fixed; right: 1rem; bottom: 1rem; background: #1d1c1a; color: #fff; padding: .5rem .75rem; border-radius: 999px; text-decoration: none; z-index: 20; }

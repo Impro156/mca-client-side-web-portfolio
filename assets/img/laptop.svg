@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Illustration of a laptop">
+<title>Illustration of a laptop</title>
+<rect width="640" height="400" fill="#eef0f4"/>
+<rect x="170" y="80" width="300" height="190" rx="10" fill="#2f3542"/><rect x="185" y="95" width="270" height="160" fill="#7ec8e3"/><path d="M120 270 h400 l-30 40 h-340z" fill="#a4abb6"/><rect x="0" y="354" width="640" height="46" fill="#ffffff" opacity=".82"/><text x="24" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#1d1c1a">Laptop — 14 inch</text>
+</svg>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 8: Build a to-do list application: add, complete, edit, delete and filter tasks, show remaining count, and save tasks in localStorage so they s">
+  <title>To-do list application · Unit 3 · JavaScript · Practical 8</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.todo { max-width: 36rem; }
+.todo-add { display: flex; gap: .5rem; flex-wrap: wrap; }
+.todo-add input { flex: 1 1 14rem; }
+.todo-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; margin: .75rem 0; font-size: .9rem; }
+.filters { display: flex; gap: .25rem; }
+.demo .filters [aria-pressed=true] { background: #1d1c1a; color: #fff; }
+.todo-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid #eee; }
+.todo-list li { display: flex; align-items: center; gap: .6rem; padding: .5rem .25rem; border-bottom: 1px solid #eee; }
+.todo-list li.high .t-text::after { content: "HIGH"; margin-left: .5rem; font: 700 .65rem system-ui; color: #fff; background: #b42318; padding: .1rem .35rem; border-radius: 4px; vertical-align: middle; }
+.todo-list li.done .t-text { text-decoration: line-through; color: #888; }
+.t-text { flex: 1; }
+.todo-list input[type=text] { flex: 1; }
+.demo .todo-list button { padding: .15rem .5rem; font-size: .8rem; }
+.todo-empty { color: #777; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 8</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p07-form-validation-techniques/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p09-event-driven-quiz/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 8</p>
+      <h1 id="brief-title">To-do list application</h1>
+      <figure class="question">
+        <blockquote><p>Build a to-do list application: add, complete, edit, delete and filter tasks, show remaining count, and save tasks in localStorage so they survive a page reload.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>CRUD on an array</code></li><li><code>event delegation</code></li><li><code>localStorage + JSON</code></li><li><code>filters</code></li><li><code>accessible checkboxes</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="todo">
+        <form id="todo-form" class="todo-add">
+          <label for="todo-text" class="sr">New task</label>
+          <input id="todo-text" type="text" placeholder="What needs to be done?" required maxlength="80" autocomplete="off">
+          <select id="todo-pri" aria-label="Priority"><option value="normal">Normal</option><option value="high">High</option></select>
+          <button type="submit">Add</button>
+        </form>
+        <div class="todo-bar">
+          <span id="todo-count" role="status">0 tasks left</span>
+          <div class="filters" role="group" aria-label="Filter tasks">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="active" aria-pressed="false">Active</button>
+            <button type="button" data-filter="done" aria-pressed="false">Done</button>
+          </div>
+          <button type="button" id="todo-clear">Clear completed</button>
+        </div>
+        <ul id="todo-list" class="todo-list"></ul>
+        <p id="todo-empty" class="todo-empty">No tasks here. Add one above!</p>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Tasks are kept in an array of objects <code>{ id, text, done, priority }</code>. Every change updates the array, saves it with <code>localStorage.setItem("tasks", JSON.stringify(tasks))</code> and re-renders the list. If storage is unavailable (private mode), the app still works for the current visit.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

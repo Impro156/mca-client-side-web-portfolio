@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q10: Create a dashboard page with &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;aside&gt;, &lt;footer&gt;, plus an animated &lt;canvas&gt; graph.">
+  <title>Dashboard with animated canvas graph · HTML Assignment 4 · Advanced · Q10</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.site > header, .site > footer { background: #1d1c1a; color: #f6f4ef; padding: .75rem 1rem; }
+.site > header a, .site > footer a { color: #9be3c4; }
+.site nav ul { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: .5rem 0 0; padding: 0; }
+.site .cols { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 0; }
+.site .cols > main { flex: 3 1 22rem; }
+.site .cols > aside { flex: 1 1 12rem; background: #f3f1ea; padding: .75rem 1rem; border-radius: 6px; }
+.site article { border-bottom: 1px solid #ddd; padding-bottom: .75rem; margin-bottom: .75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q10</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q09-svg-bar-chart-page.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a></nav>
+  </header>
+  <div class="ex-main">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q10</p>
+      <h1 id="brief-title">Dashboard with animated canvas graph</h1>
+      <figure class="question">
+        <blockquote><p>Create a dashboard page with &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;aside&gt;, &lt;footer&gt;, plus an animated &lt;canvas&gt; graph.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 10</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;canvas&gt;</code></li><li><code>requestAnimationFrame()</code></li><li><code>semantic layout</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="site dash">
+        <header>
+          <h2>Lab Usage Dashboard</h2>
+          <nav aria-label="Dashboard"><ul><li><a href="#">Overview</a></li><li><a href="#">Labs</a></li><li><a href="#">Reports</a></li></ul></nav>
+        </header>
+        <div class="cols">
+          <main>
+            <h3>Systems in use this week</h3>
+            <canvas id="canvas" width="520" height="260" style="max-width:100%;border:1px solid #ddd">Canvas not supported.</canvas>
+            <p><button type="button" id="replay">Replay animation</button></p>
+          </main>
+          <aside>
+            <h3>Summary</h3>
+            <dl><dt>Peak day</dt><dd id="peak">&ndash;</dd><dt>Average</dt><dd id="avg">&ndash;</dd></dl>
+          </aside>
+        </div>
+        <footer><p>Sample data &middot; updated weekly</p></footer>
+      </div>
+    </div>
+  </div>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../js/a10-dashboard.js"></script>
+</body>
+</html>

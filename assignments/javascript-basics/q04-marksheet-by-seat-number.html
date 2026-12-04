@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q4: Display a student&#x27;s marksheet based on a specified seat number.">
+  <title>Marksheet by seat number · JavaScript Basics · Q4</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q03-hospital-registration-form.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q05-even-numbers-1-to-100.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q4</p>
+      <h1 id="brief-title">Marksheet by seat number</h1>
+      <figure class="question">
+        <blockquote><p>Display a student&#x27;s marksheet based on a specified seat number.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 4</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>arrays of objects</code></li><li><code>find()</code></li><li><code>DOM table creation</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="ms-form">
+        <label for="seat">Enter seat number</label>
+        <input type="text" id="seat" list="seats" placeholder="e.g. 1001" required>
+        <datalist id="seats"><option value="1001"></option><option value="1002"></option><option value="1003"></option><option value="1004"></option></datalist>
+        <button type="submit">Show Marksheet</button>
+      </form>
+      <p><small>Sample seat numbers: 1001 to 1004.</small></p>
+      <div id="ms-out" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q04-marksheet-by-seat-number.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Advanced · Q9: Build a profile settings form with Name, Profile Picture Upload, Colour Theme Picker, and Save button.">
+  <title>Profile settings form · HTML Assignment 3 · Advanced · Q9</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Advanced Q9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q08-booking-date-today-or-later.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q10-feedback-star-rating.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Advanced · Q9</p>
+      <h1 id="brief-title">Profile settings form</h1>
+      <figure class="question">
+        <blockquote><p>Build a profile settings form with Name, Profile Picture Upload, Colour Theme Picker, and Save button.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Advanced question 9</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>type=&quot;file&quot;</code></li><li><code>FileReader / URL.createObjectURL</code></li><li><code>type=&quot;color&quot;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo enctype="multipart/form-data">
+      <fieldset id="ps-card">
+        <legend>Profile Settings</legend>
+        <img id="ps-preview" src="../../../assets/img/avatar-placeholder.svg" alt="Profile picture preview" width="96" height="96">
+        <p class="row"><label for="ps-name">Display name</label><input type="text" id="ps-name" name="name" value="Student" required></p>
+        <p class="row"><label for="ps-pic">Profile picture</label><input type="file" id="ps-pic" name="picture" accept="image/*"></p>
+        <p class="row"><label for="ps-theme">Theme colour</label><input type="color" id="ps-theme" name="theme" value="#0b6e4f"></p>
+        <button type="submit">Save</button>
+      </fieldset>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The picture preview and theme colour update live; Save shows the submitted values.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+  <script src="../js/profile-settings.js"></script>
+</body>
+</html>

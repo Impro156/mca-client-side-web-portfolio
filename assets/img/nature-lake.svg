@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Lake with reflection of trees">
+<title>Lake with reflection of trees</title>
+<rect width="640" height="400" fill="#e6f1f5"/>
+<rect y="220" width="640" height="180" fill="#5b9bd5"/><polygon points="60,220 100,90 140,220" fill="#2e7d32"/><polygon points="60,220 100,330 140,220" fill="#2e7d32" opacity=".35"/><polygon points="170,220 210,90 250,220" fill="#2e7d32"/><polygon points="170,220 210,330 250,220" fill="#2e7d32" opacity=".35"/><polygon points="280,220 320,90 360,220" fill="#2e7d32"/><polygon points="280,220 320,330 360,220" fill="#2e7d32" opacity=".35"/><polygon points="390,220 430,90 470,220" fill="#2e7d32"/><polygon points="390,220 430,330 470,220" fill="#2e7d32" opacity=".35"/><polygon points="500,220 540,90 580,220" fill="#2e7d32"/><polygon points="500,220 540,330 580,220" fill="#2e7d32" opacity=".35"/><rect x="0" y="354" width="640" height="46" fill="#ffffff" opacity=".82"/><text x="24" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#1d1c1a">Lake View</text>
+</svg>

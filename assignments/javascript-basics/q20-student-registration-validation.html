@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q20: Create a student registration form and validate required fields, email address, and mobile number using JavaScript.">
+  <title>Student registration with validation · JavaScript Basics · Q20</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+input[aria-invalid=true], select[aria-invalid=true] { border-color: #b42318 !important; background: #fff4f2; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q20</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q19-arithmetic-two-textboxes.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q21-replace-m-with-a.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q20</p>
+      <h1 id="brief-title">Student registration with validation</h1>
+      <figure class="question">
+        <blockquote><p>Create a student registration form and validate required fields, email address, and mobile number using JavaScript.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 20</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>regex</code></li><li><code>required-field validation</code></li><li><code>focus()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="sr" novalidate>
+        <fieldset>
+          <legend>Student Registration</legend>
+          <p class="row"><label for="sr-name">Full name *</label><input type="text" id="sr-name"></p>
+          <p class="row"><label for="sr-email">Email *</label><input type="text" id="sr-email" inputmode="email"></p>
+          <p class="row"><label for="sr-mobile">Mobile *</label><input type="text" id="sr-mobile" inputmode="numeric" maxlength="10"></p>
+          <p class="row"><label for="sr-course">Course *</label>
+            <select id="sr-course"><option value="">-- Select --</option><option>MCA</option><option>MBA</option><option>BCA</option></select></p>
+          <p class="row"><label for="sr-city">City</label><input type="text" id="sr-city"></p>
+          <button type="submit">Register</button> <button type="reset">Reset</button>
+        </fieldset>
+      </form>
+      <ul id="sr-errors" class="msg-error" role="alert"></ul>
+      <p id="sr-ok" class="msg-ok" aria-live="polite"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q20-student-registration-validation.js"></script>
+</body>
+</html>

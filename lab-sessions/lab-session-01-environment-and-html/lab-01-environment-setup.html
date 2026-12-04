@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 1: Install VS Code, Browser, Extensions, Create First HTML Page">
+  <title>Environment Setup · Lab Session 1 · Lab 1</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 1</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="index.html">All exercises</a> <a href="lab-02-html-basics.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 1</p>
+      <h1 id="brief-title">Environment Setup</h1>
+      <figure class="question">
+        <blockquote><p>Install VS Code, Browser, Extensions, Create First HTML Page</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 1</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>VS Code</code></li><li><code>Live Server</code></li><li><code>&lt;!DOCTYPE html&gt;</code></li><li><code>project structure</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>1. Software installed</h2>
+      <table>
+        <caption>Checklist (tick each item as you complete it)</caption>
+        <thead><tr><th scope="col">Software</th><th scope="col">Purpose</th><th scope="col">Status</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Visual Studio Code</th><td>Code editor</td><td><input type="checkbox" aria-label="VS Code installed"></td></tr>
+          <tr><th scope="row">Google Chrome (latest)</th><td>Primary browser + DevTools</td><td><input type="checkbox" aria-label="Chrome installed"></td></tr>
+          <tr><th scope="row">Microsoft Edge / Mozilla Firefox</th><td>Cross-browser testing (optional)</td><td><input type="checkbox" aria-label="Second browser installed"></td></tr>
+        </tbody>
+      </table>
+
+      <h2>2. VS Code extensions</h2>
+      <div class="table-scroll" role="region" aria-label="Extensions table" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Extension</th><th scope="col">What it does</th><th scope="col">How to use it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Live Server</th><td>Runs a local web server and reloads the page when you save.</td><td>Right-click an HTML file &rarr; <em>Open with Live Server</em>.</td></tr>
+          <tr><th scope="row">Prettier &ndash; Code formatter</th><td>Formats HTML/CSS/JS consistently.</td><td><kbd>Shift</kbd>+<kbd>Alt</kbd>+<kbd>F</kbd>, or enable <em>Format on Save</em>.</td></tr>
+          <tr><th scope="row">Auto Rename Tag</th><td>Renames the matching closing tag automatically.</td><td>Edit an opening tag name.</td></tr>
+          <tr><th scope="row">Auto Close Tag</th><td>Inserts the closing tag as you type.</td><td>Type <code>&lt;p&gt;</code>.</td></tr>
+          <tr><th scope="row">HTML CSS Support</th><td>Suggests CSS class and id names inside HTML.</td><td>Type <code>class="</code>.</td></tr>
+          <tr><th scope="row">HTML Preview</th><td>Shows a preview pane inside VS Code.</td><td><kbd>Ctrl</kbd>+<kbd>K</kbd> <kbd>V</kbd>.</td></tr>
+          <tr><th scope="row">Open in Browser</th><td>Opens the current file in the default browser.</td><td><kbd>Alt</kbd>+<kbd>B</kbd>.</td></tr>
+          <tr><th scope="row">HTMLHint</th><td>Warns about HTML mistakes (missing alt, duplicate ids&hellip;).</td><td>Problems panel: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>.</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>3. First project structure</h2>
+      <pre><code>lab-01-first-project/
+      ├── index.html        &larr; first HTML page
+      ├── css/
+      │   └── style.css
+      ├── js/
+      │   └── script.js
+      └── images/
+          └── README.md</code></pre>
+      <p><a href="lab-01-first-project/index.html">Open the first HTML page &rarr;</a></p>
+
+      <h2>4. Steps to execute an HTML page</h2>
+      <ol>
+        <li>Create a folder and open it in VS Code (<em>File &rarr; Open Folder</em>).</li>
+        <li>Create <code>index.html</code>, type <code>!</code> and press <kbd>Tab</kbd> to insert the HTML5 boilerplate.</li>
+        <li>Save with <kbd>Ctrl</kbd>+<kbd>S</kbd>.</li>
+        <li>Right-click &rarr; <em>Open with Live Server</em>. The page opens at <code>http://127.0.0.1:5500/</code>.</li>
+        <li>Press <kbd>F12</kbd> to open Browser Developer Tools and inspect the elements.</li>
+      </ol>
+      <h2>5. Naming conventions</h2>
+      <ul>
+        <li>Use lowercase, kebab-case file names: <code>contact-us.html</code>, not <code>Contact Us.html</code>.</li>
+        <li>The home page of every folder is <code>index.html</code>.</li>
+        <li>Keep styles in <code>css/</code>, scripts in <code>js/</code> and media in <code>images/</code>.</li>
+      </ul>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

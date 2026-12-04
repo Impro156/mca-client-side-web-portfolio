@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 13: Create reusable UI components with CSS: a profile card, course cards, badges, buttons and a call-to-action section, themed with CSS custom p">
+  <title>Cards, profile components and reusable sections · Unit 2 · CSS · Practical 13</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 13</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p12-navigation-menus/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p14-before-and-after/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 13</p>
+      <h1 id="brief-title">Cards, profile components and reusable sections</h1>
+      <figure class="question">
+        <blockquote><p>Create reusable UI components with CSS: a profile card, course cards, badges, buttons and a call-to-action section, themed with CSS custom properties.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>CSS custom properties (--vars)</code></li><li><code>reusable classes</code></li><li><code>box-shadow</code></li><li><code>border-radius</code></li><li><code>transition</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <section class="ui">
+        <article class="profile card">
+          <img class="avatar" src="../../../../assets/img/avatar-placeholder.svg" alt="Profile placeholder" width="96" height="96">
+          <h2>[Student Name]</h2>
+          <p class="muted">MCA Semester I &middot; Pune</p>
+          <p><span class="badge">HTML</span> <span class="badge">CSS</span> <span class="badge">JS</span></p>
+          <p><a class="btn" href="#">View portfolio</a> <a class="btn btn-ghost" href="#">Contact</a></p>
+        </article>
+
+        <div class="course-list">
+          <article class="card course" style="--accent: #b4441b"><span class="tag">Unit 1</span><h3>HTML5 &amp; Forms</h3><p>Semantic structure and validation.</p><a class="btn" href="#">Open</a></article>
+          <article class="card course" style="--accent: #3a4fb8"><span class="tag">Unit 2</span><h3>CSS3 &amp; Responsive</h3><p>Selectors, box model, Flexbox.</p><a class="btn" href="#">Open</a></article>
+          <article class="card course" style="--accent: #8a6a00"><span class="tag">Unit 3</span><h3>JavaScript &amp; DOM</h3><p>Events and dynamic pages.</p><a class="btn" href="#">Open</a></article>
+        </div>
+
+        <section class="cta">
+          <h2>Ready for the next lab?</h2>
+          <p>Each component above reuses the same <code>.card</code>, <code>.btn</code> and <code>.badge</code> classes.</p>
+          <a class="btn btn-light" href="#">Start Lab 3</a>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

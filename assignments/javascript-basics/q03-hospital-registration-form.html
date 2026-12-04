@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q3: Design a hospital registration form using HTML and JavaScript.">
+  <title>Hospital registration form · JavaScript Basics · Q3</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q3</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q02-website-registration-form.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q04-marksheet-by-seat-number.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q3</p>
+      <h1 id="brief-title">Hospital registration form</h1>
+      <figure class="question">
+        <blockquote><p>Design a hospital registration form using HTML and JavaScript.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 3</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>form handling</code></li><li><code>validation</code></li><li><code>dynamic slip generation</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="hosp" novalidate>
+        <fieldset>
+          <legend>Patient Registration &mdash; City Care Hospital</legend>
+          <p class="row"><label for="h-name">Patient name</label><input type="text" id="h-name"></p>
+          <p class="row"><label for="h-age">Age</label><input type="number" id="h-age" min="0" max="120"></p>
+          <p class="row"><span>Gender</span>
+            <label><input type="radio" name="h-gender" value="Male"> Male</label>
+            <label><input type="radio" name="h-gender" value="Female"> Female</label>
+            <label><input type="radio" name="h-gender" value="Other"> Other</label></p>
+          <p class="row"><label for="h-blood">Blood group</label>
+            <select id="h-blood"><option value="">--</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>O+</option><option>O-</option><option>AB+</option><option>AB-</option></select></p>
+          <p class="row"><label for="h-phone">Mobile</label><input type="tel" id="h-phone" maxlength="10"></p>
+          <p class="row"><label for="h-dept">Department</label>
+            <select id="h-dept"><option value="">--</option><option>General Medicine</option><option>Orthopaedics</option><option>Cardiology</option><option>Paediatrics</option><option>ENT</option></select></p>
+          <p class="row"><label for="h-symptoms">Symptoms</label><textarea id="h-symptoms" rows="3" cols="34"></textarea></p>
+          <button type="submit">Register Patient</button> <button type="reset">Reset</button>
+        </fieldset>
+      </form>
+      <p id="h-errors" class="msg-error" role="alert"></p>
+      <div id="h-slip" class="output" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q03-hospital-registration-form.js"></script>
+</body>
+</html>

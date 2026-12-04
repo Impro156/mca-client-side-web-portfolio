@@ -1,0 +1,5 @@
+/* Practical 14 — layout of the comparison view only */
+.demo .compare { display: flex; flex-wrap: wrap; gap: 1rem; }
+.demo .compare figure { flex: 1 1 20rem; margin: 0; }
+.demo .compare figcaption { font-weight: 700; margin-bottom: .25rem; }
+.demo .compare iframe { width: 100%; height: 34rem; border: 1px solid #ccc; border-radius: 8px; background: #fff; }

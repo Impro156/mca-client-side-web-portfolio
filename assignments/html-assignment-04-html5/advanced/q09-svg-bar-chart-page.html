@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q9: Build a webpage that has a semantic structure and an inline SVG chart (e.g., bar chart using &lt;rect&gt;).">
+  <title>Semantic page with SVG bar chart · HTML Assignment 4 · Advanced · Q9</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.site > header, .site > footer { background: #1d1c1a; color: #f6f4ef; padding: .75rem 1rem; }
+.site > header a, .site > footer a { color: #9be3c4; }
+.site nav ul { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: .5rem 0 0; padding: 0; }
+.site .cols { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 0; }
+.site .cols > main { flex: 3 1 22rem; }
+.site .cols > aside { flex: 1 1 12rem; background: #f3f1ea; padding: .75rem 1rem; border-radius: 6px; }
+.site article { border-bottom: 1px solid #ddd; padding-bottom: .75rem; margin-bottom: .75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q08-bouncing-ball.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q10-animated-dashboard.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <div class="ex-main">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q9</p>
+      <h1 id="brief-title">Semantic page with SVG bar chart</h1>
+      <figure class="question">
+        <blockquote><p>Build a webpage that has a semantic structure and an inline SVG chart (e.g., bar chart using &lt;rect&gt;).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 9</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;figure&gt;</code></li><li><code>&lt;svg&gt;</code></li><li><code>&lt;rect&gt;</code></li><li><code>&lt;text&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="site">
+        <header><h2>Department Results 2026</h2></header>
+        <main>
+          <article>
+            <h3>Pass percentage by subject</h3>
+            <figure>
+              <svg viewBox="0 0 420 260" width="420" height="260" role="img" aria-labelledby="chart-title chart-desc">
+                <title id="chart-title">Pass percentage by subject</title>
+                <desc id="chart-desc">Java 92%, DBMS 88%, Web 95%, Python 90%, COA 84%</desc>
+                <line x1="50" y1="220" x2="410" y2="220" stroke="#333"/>
+                <line x1="50" y1="20" x2="50" y2="220" stroke="#333"/>
+                <g font-size="11" fill="#333" text-anchor="end">
+                  <text x="44" y="224">0</text><text x="44" y="124">50</text><text x="44" y="24">100</text>
+                </g>
+                <g fill="#0b6e4f">
+                  <rect x="70"  y="36"  width="46" height="184"/>
+                  <rect x="138" y="44"  width="46" height="176"/>
+                  <rect x="206" y="30"  width="46" height="190" fill="#b4441b"/>
+                  <rect x="274" y="40"  width="46" height="180"/>
+                  <rect x="342" y="52"  width="46" height="168"/>
+                </g>
+                <g font-size="12" text-anchor="middle" fill="#111">
+                  <text x="93" y="240">Java</text><text x="161" y="240">DBMS</text><text x="229" y="240">Web</text>
+                  <text x="297" y="240">Python</text><text x="365" y="240">COA</text>
+                  <text x="93" y="30">92</text><text x="161" y="38">88</text><text x="229" y="24">95</text>
+                  <text x="297" y="34">90</text><text x="365" y="46">84</text>
+                </g>
+              </svg>
+              <figcaption>Figure: Pass percentage, MCA Semester I (sample data)</figcaption>
+            </figure>
+          </article>
+        </main>
+        <footer><p>Source: illustrative data for practice.</p></footer>
+      </div>
+    </div>
+  </div>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

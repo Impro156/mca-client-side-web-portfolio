@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Sports ground with goal post">
+<title>Sports ground with goal post</title>
+<rect width="640" height="400" fill="#cfe7f5"/>
+<rect y="200" width="640" height="200" fill="#4c9a2a"/><rect x="40" y="220" width="560" height="140" fill="none" stroke="#fff" stroke-width="4"/><line x1="320" y1="220" x2="320" y2="360" stroke="#fff" stroke-width="4"/><circle cx="320" cy="290" r="40" fill="none" stroke="#fff" stroke-width="4"/><circle cx="400" cy="300" r="10" fill="#fff"/><rect x="0" y="354" width="640" height="46" fill="#ffffff" opacity=".82"/><text x="24" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#1d1c1a">Sports Ground</text>
+</svg>

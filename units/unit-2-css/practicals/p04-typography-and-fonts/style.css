@@ -1,0 +1,31 @@
+/* Practical 4 — fonts and typography */
+.demo .fluid { font-size: clamp(1.4rem, 4vw, 2.6rem); letter-spacing: -.02em; }
+.demo .serif   { font-family: Georgia, "Times New Roman", serif; }
+.demo .sans    { font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+.demo .mono    { font-family: Consolas, "Courier New", monospace; }
+.demo .cursive { font-family: "Comic Sans MS", "Segoe Print", cursive; }
+
+.demo .px  { font-size: 16px; }
+.demo .rem { font-size: 1.25rem; }
+.demo .em-parent { font-size: 20px; }
+.demo .em  { font-size: 1.5em; }
+
+.demo .w300 { font-weight: 300; }
+.demo .w400 { font-weight: 400; }
+.demo .w700 { font-weight: 700; }
+.demo .ital { font-style: italic; }
+.demo .under { text-decoration: underline wavy #b4441b; }
+.demo .strike { text-decoration: line-through; }
+.demo .over { text-decoration: overline; }
+
+.demo .upper { text-transform: uppercase; }
+.demo .caps { text-transform: capitalize; }
+.demo .small-caps { font-variant: small-caps; }
+.demo .tracking { letter-spacing: .2em; }
+.demo .words { word-spacing: .6em; }
+
+.demo .tight { line-height: 1.1; max-width: 32rem; }
+.demo .loose { line-height: 1.8; max-width: 32rem; }
+.demo .center { text-align: center; background: #f4f1e8; }
+.demo .right { text-align: right; background: #f4f1e8; }
+.demo .shadow { font-size: 2rem; font-weight: 800; color: #3a4fb8; text-shadow: 3px 3px 0 #f2c14e; }

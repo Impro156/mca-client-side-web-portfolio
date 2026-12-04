@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 1: Demonstrate JavaScript variables (let, const, var), primitive and reference data types, typeof, type conversion and arithmetic, comparison a">
+  <title>Variables, data types and operators · Unit 3 · JavaScript · Practical 1</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 1</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../../index.html">All exercises</a> <a href="../p02-conditionals-and-loops/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 1</p>
+      <h1 id="brief-title">Variables, data types and operators</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate JavaScript variables (let, const, var), primitive and reference data types, typeof, type conversion and arithmetic, comparison and logical operators.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>let / const / var</code></li><li><code>typeof</code></li><li><code>Number() / String()</code></li><li><code>== vs ===</code></li><li><code>&amp;&amp; || !</code></li><li><code>?? and ?.</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Type inspector</h2>
+      <form id="ti">
+        <label for="ti-in">Type any value (JavaScript literal)</label>
+        <input id="ti-in" type="text" value="42" size="24">
+        <button type="submit">Inspect</button>
+        <p><small>Examples: <code>"hello"</code> &middot; <code>3.14</code> &middot; <code>true</code> &middot; <code>null</code> &middot; <code>[1,2,3]</code> &middot; <code>{"a":1}</code></small></p>
+      </form>
+      <pre id="ti-out" class="output" aria-live="polite"></pre>
+      <h2>Operators</h2>
+      <p><label for="op-a">a</label> <input id="op-a" type="number" value="7"> <label for="op-b">b</label> <input id="op-b" type="number" value="3">
+        <button type="button" id="op-run">Evaluate</button></p>
+      <div class="table-scroll" role="region" aria-label="Operator results" tabindex="0"><table id="op-table"><thead><tr><th scope="col">Expression</th><th scope="col">Result</th></tr></thead><tbody></tbody></table></div>
+      <h2>Declarations</h2>
+      <pre id="decl" class="output"></pre>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The type inspector parses your input with <code>JSON.parse</code> (never <code>eval</code>), so only data literals are accepted.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

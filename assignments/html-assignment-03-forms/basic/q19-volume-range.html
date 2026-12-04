@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Basic · Q19: Create a range input for selecting volume level (1-100).">
+  <title>Volume range input · HTML Assignment 3 · Basic · Q19</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Basic Q19</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q18-favourite-colour.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q20-fieldset-personal-details.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Basic · Q19</p>
+      <h1 id="brief-title">Volume range input</h1>
+      <figure class="question">
+        <blockquote><p>Create a range input for selecting volume level (1-100).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Basic question 19</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>type=&quot;range&quot;</code></li><li><code>min / max</code></li><li><code>&lt;output&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo oninput="vol.value = volume.value">
+      <label for="volume">Volume</label>
+      <input type="range" id="volume" name="volume" min="1" max="100" value="50">
+      <output name="vol" for="volume">50</output>
+      <p><button type="submit">Submit</button></p>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The form&rsquo;s <code>oninput</code> attribute copies the slider value into the <code>&lt;output&gt;</code> element.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>

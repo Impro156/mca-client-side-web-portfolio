@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q3: Combine &lt;figure&gt; with image thumbnails, each having captions (like a mini photo gallery).">
+  <title>Mini photo gallery · HTML Assignment 4 · Advanced · Q3</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem; }
+.gallery figure { margin: 0; border: 1px solid #ddd; padding: .4rem; border-radius: 6px; background: #faf9f6; }
+.gallery img { width: 100%; height: auto; display: block; }
+.gallery figcaption { font-size: .85rem; text-align: center; padding-top: .25rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q3</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q02-three-article-blog.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q04-newspaper-layout.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q3</p>
+      <h1 id="brief-title">Mini photo gallery</h1>
+      <figure class="question">
+        <blockquote><p>Combine &lt;figure&gt; with image thumbnails, each having captions (like a mini photo gallery).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 3</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;figure&gt;</code></li><li><code>&lt;figcaption&gt;</code></li><li><code>thumbnails</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="gallery">
+        <figure><a href="../../../assets/img/goa-beach.svg"><img src="../../../assets/img/goa-beach.svg" alt="Beach with palm tree" width="160" height="100" loading="lazy"></a><figcaption>Goa beach</figcaption></figure>
+        <figure><a href="../../../assets/img/kerala-backwaters.svg"><img src="../../../assets/img/kerala-backwaters.svg" alt="Houseboat on backwaters" width="160" height="100" loading="lazy"></a><figcaption>Kerala backwaters</figcaption></figure>
+        <figure><a href="../../../assets/img/ladakh-mountains.svg"><img src="../../../assets/img/ladakh-mountains.svg" alt="Snow mountains" width="160" height="100" loading="lazy"></a><figcaption>Ladakh peaks</figcaption></figure>
+        <figure><a href="../../../assets/img/jaipur-fort.svg"><img src="../../../assets/img/jaipur-fort.svg" alt="Fort with arches" width="160" height="100" loading="lazy"></a><figcaption>Jaipur fort</figcaption></figure>
+        <figure><a href="../../../assets/img/nature-hills.svg"><img src="../../../assets/img/nature-hills.svg" alt="Green hills" width="160" height="100" loading="lazy"></a><figcaption>Western Ghats</figcaption></figure>
+        <figure><a href="../../../assets/img/nature-lake.svg"><img src="../../../assets/img/nature-lake.svg" alt="Lake with trees" width="160" height="100" loading="lazy"></a><figcaption>Lake view</figcaption></figure>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Each thumbnail links to the full-size image.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 9: Create a responsive page using the viewport meta tag, flexible sizing (%, rem, clamp, max-width) and mobile-first media queries.">
+  <title>Responsive design with media queries · Unit 2 · CSS · Practical 9</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p08-flexbox-page-layout/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p10-styling-forms/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 9</p>
+      <h1 id="brief-title">Responsive design with media queries</h1>
+      <figure class="question">
+        <blockquote><p>Create a responsive page using the viewport meta tag, flexible sizing (%, rem, clamp, max-width) and mobile-first media queries.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;meta name=&quot;viewport&quot;&gt;</code></li><li><code>mobile-first</code></li><li><code>@media (min-width)</code></li><li><code>clamp()</code></li><li><code>max-width: 100%</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <p class="bp" role="status">Current layout: </p>
+      <header class="hero">
+        <h2>Responsive Course Catalogue</h2>
+        <p>Resize the browser (or use DevTools device mode, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>) to see the layout change.</p>
+      </header>
+      <div class="r-grid">
+        <article><img src="../../../../assets/img/laptop.svg" alt="" width="320" height="200"><h3>HTML5</h3><p>Structure &amp; semantics</p></article>
+        <article><img src="../../../../assets/img/keyboard.svg" alt="" width="320" height="200"><h3>CSS3</h3><p>Style &amp; layout</p></article>
+        <article><img src="../../../../assets/img/smartwatch.svg" alt="" width="320" height="200"><h3>Responsive</h3><p>Every screen size</p></article>
+        <article><img src="../../../../assets/img/headphones.svg" alt="" width="320" height="200"><h3>JavaScript</h3><p>Behaviour &amp; DOM</p></article>
+      </div>
+      <div class="r-split">
+        <section><h3>Main content</h3><p>On phones this block is full width. From 900px it takes two-thirds of the row.</p></section>
+        <aside><h3>Sidebar</h3><p>Moves beside the main content on wide screens.</p></aside>
+      </div>
+      <p class="hide-mobile">This line is hidden on screens narrower than 600px.</p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

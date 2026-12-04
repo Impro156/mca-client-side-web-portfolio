@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 13: Embed Google Maps, websites and videos using iframes">
+  <title>Iframes · Lab Session 1 · Lab 13</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 13</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-12-html5-elements.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-14-entities-and-symbols.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 13</p>
+      <h1 id="brief-title">Iframes</h1>
+      <figure class="question">
+        <blockquote><p>Embed Google Maps, websites and videos using iframes</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 13</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;iframe&gt;</code></li><li><code>title</code></li><li><code>loading=lazy</code></li><li><code>sandbox</code></li><li><code>allowfullscreen</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>1. Google Maps</h2>
+      <iframe src="https://www.google.com/maps?q=Bharati+Vidyapeeth+IMED+Erandwane+Pune&amp;output=embed"
+              width="480" height="300" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Map showing Bharati Vidyapeeth IMED, Erandwane, Pune"></iframe>
+
+      <h2>2. Websites</h2>
+      <p>A page from this portfolio (same origin):</p>
+      <iframe src="lab-04-lists.html" width="480" height="260" title="Lab 4 Lists page embedded" loading="lazy"></iframe>
+      <p>An external website that allows framing:</p>
+      <iframe src="https://example.com/" width="480" height="200" title="example.com" loading="lazy" sandbox></iframe>
+      <p><small>Many sites (Google, banks, social media) send an <code>X-Frame-Options</code> or CSP header that blocks embedding, so the frame stays blank for them.</small></p>
+
+      <h2>3. Video</h2>
+      <iframe width="480" height="270" src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE"
+              title="YouTube video embedded with an iframe" loading="lazy"
+              allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

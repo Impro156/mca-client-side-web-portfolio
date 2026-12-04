@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Advanced · Q5: Create a job application form with File Upload restricted to only PDFs or DOCs.">
+  <title>Job application with PDF/DOC upload · HTML Assignment 3 · Advanced · Q5</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Advanced Q5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q04-survey-form.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q06-submit-disabled-when-empty.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Advanced · Q5</p>
+      <h1 id="brief-title">Job application with PDF/DOC upload</h1>
+      <figure class="question">
+        <blockquote><p>Create a job application form with File Upload restricted to only PDFs or DOCs.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Advanced question 5</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>accept</code></li><li><code>change event</code></li><li><code>setCustomValidity()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo enctype="multipart/form-data">
+      <fieldset>
+        <legend>Job Application &mdash; Junior Web Developer</legend>
+        <p class="row"><label for="ja-name">Full name</label><input type="text" id="ja-name" name="name" required></p>
+        <p class="row"><label for="ja-email">Email</label><input type="email" id="ja-email" name="email" required></p>
+        <p class="row"><label for="ja-exp">Experience (years)</label><input type="number" id="ja-exp" name="experience" min="0" max="40" required></p>
+        <p class="row"><label for="ja-cv">Resume (PDF/DOC/DOCX)</label>
+          <input type="file" id="ja-cv" name="resume" required
+                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></p>
+        <p id="ja-msg" class="msg-error" aria-live="polite"></p>
+        <button type="submit">Apply</button>
+      </fieldset>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+  <script src="../js/job-application.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 2: Create following table structure using HTML: ‘MCA II’ merged down the first column, with Sem III and Sem IV subjects.">
+  <title>Semester-wise subjects (row span) · Lab Session 2 · Exercise 2</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 2</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex01-student-details-table.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex03-department-semester-merged.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 2</p>
+      <h1 id="brief-title">Semester-wise subjects (row span)</h1>
+      <figure class="question">
+        <blockquote><p>Create following table structure using HTML: ‘MCA II’ merged down the first column, with Sem III and Sem IV subjects.</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>rowspan</code></li><li><code>scope=&quot;row&quot;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Semester-wise subjects" tabindex="0">
+      <table>
+        <caption>MCA II &mdash; Semester III and IV subjects</caption>
+        <thead>
+          <tr><th scope="row" rowspan="4">MCA II</th><th scope="col">Sem III</th><th scope="col">Sem IV</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Software Engineering</td><td>UML &amp; Design Patterns</td></tr>
+          <tr><td>Networking</td><td>Unix &amp; Linux internals</td></tr>
+          <tr><td>Object Oriented Programming</td><td>Internet Programming</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p><code>rowspan="4"</code> makes the &ldquo;MCA II&rdquo; cell occupy the header row and the three subject rows, exactly as in the supplied structure.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

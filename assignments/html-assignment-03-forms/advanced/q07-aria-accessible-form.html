@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Advanced · Q7: Add ARIA labels and roles for accessibility in a form with multiple input types.">
+  <title>ARIA labels and roles · HTML Assignment 3 · Advanced · Q7</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Advanced Q7</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q06-submit-disabled-when-empty.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q08-booking-date-today-or-later.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Advanced · Q7</p>
+      <h1 id="brief-title">ARIA labels and roles</h1>
+      <figure class="question">
+        <blockquote><p>Add ARIA labels and roles for accessibility in a form with multiple input types.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Advanced question 7</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>aria-label</code></li><li><code>aria-labelledby</code></li><li><code>aria-describedby</code></li><li><code>role=radiogroup</code></li><li><code>aria-invalid</code></li><li><code>aria-live</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo aria-labelledby="acc-title" id="ac-form" novalidate>
+      <h2 id="acc-title">Accessible Event Registration</h2>
+      <div class="row">
+        <label for="ac-name">Full name</label>
+        <input type="text" id="ac-name" name="name" required aria-required="true" aria-describedby="ac-name-help">
+        <small id="ac-name-help">As printed on your ID card.</small>
+      </div>
+      <div class="row">
+        <label for="ac-email">Email</label>
+        <input type="email" id="ac-email" name="email" required aria-required="true" aria-describedby="ac-email-err">
+        <span id="ac-email-err" class="msg-error" role="alert" aria-live="assertive"></span>
+      </div>
+      <div class="row">
+        <span id="ac-mode-label">Attendance mode</span>
+        <div role="radiogroup" aria-labelledby="ac-mode-label">
+          <label><input type="radio" name="mode" value="In person" checked> In person</label>
+          <label><input type="radio" name="mode" value="Online"> Online</label>
+        </div>
+      </div>
+      <div class="row">
+        <label for="ac-session">Session</label>
+        <select id="ac-session" name="session" aria-describedby="ac-session-help">
+          <option>Morning (10:00)</option><option>Afternoon (14:00)</option>
+        </select>
+        <small id="ac-session-help">All times are IST.</small>
+      </div>
+      <div class="row">
+        <input type="search" name="topic" aria-label="Search a topic you are interested in" placeholder="Search topics">
+      </div>
+      <div class="row">
+        <label><input type="checkbox" name="updates" value="yes" aria-describedby="ac-upd"> Send me updates</label>
+        <small id="ac-upd">At most one email per week.</small>
+      </div>
+      <button type="submit" aria-label="Submit event registration">Register</button>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Each control has an accessible name (<code>&lt;label&gt;</code>, <code>aria-label</code> or <code>aria-labelledby</code>), extra help is linked with <code>aria-describedby</code>, the radio group uses <code>role="radiogroup"</code>, and errors are announced by screen readers through <code>role="alert"</code> and <code>aria-invalid</code>.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+  <script src="../js/aria-accessible-form.js"></script>
+</body>
+</html>

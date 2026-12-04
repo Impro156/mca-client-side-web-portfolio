@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Advanced · Q3: Create a multi-step form: Step 1 (Personal Info), Step 2 (Contact Info), Step 3 (Submit).">
+  <title>Multi-step form · HTML Assignment 3 · Advanced · Q3</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Advanced Q3</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q02-password-pattern.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q04-survey-form.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Advanced · Q3</p>
+      <h1 id="brief-title">Multi-step form</h1>
+      <figure class="question">
+        <blockquote><p>Create a multi-step form: Step 1 (Personal Info), Step 2 (Contact Info), Step 3 (Submit).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Advanced question 3</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;fieldset&gt;</code></li><li><code>hidden</code></li><li><code>reportValidity()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo id="ms-form">
+      <p id="ms-progress" aria-live="polite"><strong>Step 1 of 3</strong></p>
+      <fieldset class="step" data-step="1">
+        <legend>Step 1 &mdash; Personal Info</legend>
+        <p class="row"><label for="ms-name">Full name</label><input type="text" id="ms-name" name="name" required></p>
+        <p class="row"><label for="ms-dob">Date of birth</label><input type="date" id="ms-dob" name="dob" required></p>
+        <button type="button" data-next>Next</button>
+      </fieldset>
+      <fieldset class="step" data-step="2" hidden>
+        <legend>Step 2 &mdash; Contact Info</legend>
+        <p class="row"><label for="ms-email">Email</label><input type="email" id="ms-email" name="email" required></p>
+        <p class="row"><label for="ms-phone">Phone</label><input type="tel" id="ms-phone" name="phone" pattern="[0-9]{10}" title="10 digits" required></p>
+        <button type="button" data-back>Back</button> <button type="button" data-next>Next</button>
+      </fieldset>
+      <fieldset class="step" data-step="3" hidden>
+        <legend>Step 3 &mdash; Review &amp; Submit</legend>
+        <dl id="ms-review"></dl>
+        <button type="button" data-back>Back</button> <button type="submit">Submit</button>
+      </fieldset>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+  <script src="../js/multi-step-form.js"></script>
+</body>
+</html>

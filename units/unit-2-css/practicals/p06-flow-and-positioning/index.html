@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 6: Create layouts using normal document flow (block, inline, inline-block) and CSS positioning (static, relative, absolute, fixed, sticky) with">
+  <title>Normal flow and CSS positioning · Unit 2 · CSS · Practical 6</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 6</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p05-box-model/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p07-flexbox-fundamentals/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 6</p>
+      <h1 id="brief-title">Normal flow and CSS positioning</h1>
+      <figure class="question">
+        <blockquote><p>Create layouts using normal document flow (block, inline, inline-block) and CSS positioning (static, relative, absolute, fixed, sticky) with z-index.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>display: block / inline / inline-block</code></li><li><code>position</code></li><li><code>top / left</code></li><li><code>z-index</code></li><li><code>position: sticky</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Normal flow</h2>
+      <div class="flow">
+        <div class="blk">block</div><div class="blk">block (new line, full width)</div>
+        <span class="inl">inline</span> <span class="inl">inline (width ignored)</span>
+        <span class="ib">inline-block</span> <span class="ib">inline-block (has width)</span>
+      </div>
+
+      <h2>Positioning</h2>
+      <div class="stage">
+        <div class="box static">static (default)</div>
+        <div class="box relative">relative: top 10px; left 40px</div>
+        <div class="box absolute">absolute: top 10px; right 10px</div>
+        <div class="badge">NEW</div>
+      </div>
+
+      <h2>z-index (stacking order)</h2>
+      <div class="stack">
+        <div class="card z1">z-index: 1</div>
+        <div class="card z3">z-index: 3</div>
+        <div class="card z2">z-index: 2</div>
+      </div>
+
+      <h2>position: sticky</h2>
+      <div class="scroller" tabindex="0" aria-label="Scrollable list with sticky headers">
+        <h3 class="sticky">A</h3><p>Aarav</p><p>Ananya</p><p>Amit</p>
+        <h3 class="sticky">B</h3><p>Bhavna</p><p>Bharat</p><p>Bilal</p>
+        <h3 class="sticky">C</h3><p>Chetan</p><p>Chitra</p><p>Charu</p>
+      </div>
+
+      <h2>position: fixed</h2>
+      <p>The &ldquo;Back to top&rdquo; button in the bottom-right corner of the window is fixed: it stays put while you scroll.</p>
+      <a class="to-top" href="#solution">&uarr; Top</a>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

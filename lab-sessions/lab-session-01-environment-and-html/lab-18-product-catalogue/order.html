@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab 18 mini project: e-commerce product catalogue built with HTML only.">
+  <title>Order Form · ShopSmart (Lab 18)</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <h1>ShopSmart &mdash; Order Form</h1>
+  <nav><a href="index.html">&larr; Back to catalogue</a></nav>
+  <hr>
+</header>
+<main>
+  <form action="#" method="get">
+    <fieldset>
+      <legend>Product</legend>
+      <p><label for="o-product">Product</label><br>
+        <select id="o-product" name="product" required>
+          <option value="laptop">UltraBook 14 &mdash; &#8377;54,999</option>
+          <option value="headphones">BassWave Wireless Headphones &mdash; &#8377;2,999</option>
+          <option value="smartwatch">FitPulse Smartwatch &mdash; &#8377;3,499</option>
+          <option value="keyboard">TypeMaster Mechanical Keyboard &mdash; &#8377;2,499</option>
+          <option value="backpack">Commuter Laptop Backpack &mdash; &#8377;1,499</option>
+          <option value="water-bottle">Steel Water Bottle 1L &mdash; &#8377;599</option>
+        </select></p>
+      <p><label for="o-qty">Quantity</label><br><input type="number" id="o-qty" name="qty" min="1" max="5" value="1" required></p>
+    </fieldset>
+    <fieldset>
+      <legend>Delivery details</legend>
+      <p><label for="o-name">Full name</label><br><input type="text" id="o-name" name="name" required></p>
+      <p><label for="o-phone">Mobile</label><br><input type="tel" id="o-phone" name="mobile" pattern="[6-9][0-9]{9}" required></p>
+      <p><label for="o-addr">Address</label><br><textarea id="o-addr" name="address" rows="3" cols="40" required></textarea></p>
+      <p><label for="o-pin">PIN code</label><br><input type="text" id="o-pin" name="pin" pattern="[0-9]{6}" required></p>
+    </fieldset>
+    <fieldset>
+      <legend>Payment</legend>
+      <label><input type="radio" name="payment" value="cod" checked> Cash on delivery</label><br>
+      <label><input type="radio" name="payment" value="upi"> UPI</label>
+    </fieldset>
+    <p><input type="submit" value="Place order (demo)"> <input type="reset" value="Clear"></p>
+  </form>
+  <p><small>This is a practice form &mdash; no order is placed and no payment is taken.</small></p>
+</main>
+</body>
+</html>

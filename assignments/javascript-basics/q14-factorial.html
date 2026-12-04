@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q14: Write a JavaScript program to calculate the factorial of a given number.">
+  <title>Factorial of a number · JavaScript Basics · Q14</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q14</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q13-login-blank-check.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q15-setinterval-clearinterval.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q14</p>
+      <h1 id="brief-title">Factorial of a number</h1>
+      <figure class="question">
+        <blockquote><p>Write a JavaScript program to calculate the factorial of a given number.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 14</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>for loop</code></li><li><code>BigInt</code></li><li><code>input validation</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="fact">
+        <label for="n">Enter a whole number (0&ndash;170)</label>
+        <input type="number" id="n" min="0" max="170" step="1" required>
+        <button type="submit">Calculate</button>
+      </form>
+      <p id="fact-out" class="output" aria-live="polite"></p>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>A loop multiplies 1 &times; 2 &times; &hellip; &times; n. <code>BigInt</code> keeps every digit exact even for large numbers.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q14-factorial.js"></script>
+</body>
+</html>

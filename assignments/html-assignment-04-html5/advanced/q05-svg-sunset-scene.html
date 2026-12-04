@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q5: Draw a sunset scene in SVG (sun = circle, ground = rectangle, rays = lines).">
+  <title>SVG sunset scene · HTML Assignment 4 · Advanced · Q5</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q04-newspaper-layout.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q06-canvas-house.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q5</p>
+      <h1 id="brief-title">SVG sunset scene</h1>
+      <figure class="question">
+        <blockquote><p>Draw a sunset scene in SVG (sun = circle, ground = rectangle, rays = lines).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 5</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;circle&gt;</code></li><li><code>&lt;rect&gt;</code></li><li><code>&lt;line&gt;</code></li><li><code>&lt;linearGradient&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <svg viewBox="0 0 400 260" width="400" height="260" role="img" aria-label="Sunset with sun, rays and ground">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#3a2d6b"/><stop offset=".6" stop-color="#f26b3a"/><stop offset="1" stop-color="#ffd27a"/>
+          </linearGradient>
+        </defs>
+        <rect width="400" height="260" fill="url(#sky)"/>
+        <g stroke="#ffe08a" stroke-width="3" stroke-linecap="round">
+          <line x1="200" y1="190" x2="200" y2="70"/>
+          <line x1="200" y1="190" x2="110" y2="95"/>
+          <line x1="200" y1="190" x2="290" y2="95"/>
+          <line x1="200" y1="190" x2="60" y2="150"/>
+          <line x1="200" y1="190" x2="340" y2="150"/>
+        </g>
+        <circle cx="200" cy="190" r="55" fill="#ffb347"/>
+        <rect x="0" y="190" width="400" height="70" fill="#2f4f2f"/>
+      </svg>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

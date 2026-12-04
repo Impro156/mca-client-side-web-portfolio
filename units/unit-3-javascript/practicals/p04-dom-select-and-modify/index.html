@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 4: Select elements with getElementById, querySelector and querySelectorAll, and modify their text, HTML, attributes, classes and inline styles;">
+  <title>Selecting and modifying DOM elements · Unit 3 · JavaScript · Practical 4</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.dom-grid { display: flex; flex-wrap: wrap; gap: 1rem; } .panel { flex: 1 1 18rem; border: 1px solid #ddd; border-radius: 8px; padding: .75rem 1rem; } .btns { display: flex; flex-wrap: wrap; gap: .4rem; } .boxed { outline: 3px solid #b4441b; background: #fff4cc; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p03-arrays-and-functions/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p05-dynamic-content/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 4</p>
+      <h1 id="brief-title">Selecting and modifying DOM elements</h1>
+      <figure class="question">
+        <blockquote><p>Select elements with getElementById, querySelector and querySelectorAll, and modify their text, HTML, attributes, classes and inline styles; create, insert and remove elements.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>getElementById</code></li><li><code>querySelector(All)</code></li><li><code>textContent / innerHTML</code></li><li><code>setAttribute</code></li><li><code>classList</code></li><li><code>createElement / append / remove</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="dom-grid">
+        <section class="panel">
+          <h2>Target</h2>
+          <h3 id="headline">Welcome to the DOM lab</h3>
+          <p class="para">Paragraph one.</p>
+          <p class="para">Paragraph two.</p>
+          <img id="pic" src="../../../../assets/img/library.svg" alt="Library" width="240" height="150">
+          <ul id="items"><li>Item 1</li><li>Item 2</li></ul>
+        </section>
+        <section class="panel">
+          <h2>Actions</h2>
+          <p><label for="new-text">New heading text</label><br><input id="new-text" type="text" value="DOM changed!"></p>
+          <p class="btns">
+            <button type="button" data-act="text">textContent</button>
+            <button type="button" data-act="html">innerHTML</button>
+            <button type="button" data-act="style">style.color</button>
+            <button type="button" data-act="class">classList.toggle</button>
+            <button type="button" data-act="all">querySelectorAll</button>
+            <button type="button" data-act="attr">setAttribute (src)</button>
+            <button type="button" data-act="add">createElement + append</button>
+            <button type="button" data-act="remove">remove()</button>
+          </p>
+          <pre id="dom-log" class="output" aria-live="polite"></pre>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

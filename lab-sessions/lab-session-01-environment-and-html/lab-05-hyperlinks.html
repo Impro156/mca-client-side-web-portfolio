@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 5: Design a webpage with internal, external, email and bookmark links">
+  <title>Hyperlinks · Lab Session 1 · Lab 5</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-04-lists.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-06-images.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 5</p>
+      <h1 id="brief-title">Hyperlinks</h1>
+      <figure class="question">
+        <blockquote><p>Design a webpage with internal, external, email and bookmark links</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 5</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>href=&quot;page.html&quot;</code></li><li><code>href=&quot;https://&quot;</code></li><li><code>href=&quot;mailto:&quot;</code></li><li><code>href=&quot;#id&quot;</code></li><li><code>target=&quot;_blank&quot;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <nav aria-label="On this page">
+        <h2 id="top">Contents (bookmark links)</h2>
+        <ul>
+          <li><a href="#internal">Internal links</a></li>
+          <li><a href="#external">External links</a></li>
+          <li><a href="#email">Email links</a></li>
+          <li><a href="#bookmark">Bookmark links</a></li>
+        </ul>
+      </nav>
+      <section id="internal">
+        <h2>1. Internal links</h2>
+        <p>Internal links open another page of the same website using a relative path:</p>
+        <ul>
+          <li><a href="lab-04-lists.html">Lab 4 &mdash; Lists</a></li>
+          <li><a href="lab-06-images.html">Lab 6 &mdash; Images</a></li>
+          <li><a href="index.html">Lab Session 1 home</a></li>
+        </ul>
+      </section>
+      <section id="external">
+        <h2>2. External links</h2>
+        <ul>
+          <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN Web Docs &mdash; HTML</a> (opens in a new tab)</li>
+          <li><a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer">World Wide Web Consortium (W3C)</a></li>
+          <li><a href="https://javascript.info/">The Modern JavaScript Tutorial</a> (same tab)</li>
+        </ul>
+      </section>
+      <section id="email">
+        <h2>3. Email links</h2>
+        <p><a href="mailto:office@example.com">Email the MCA office</a></p>
+        <p><a href="mailto:office@example.com?subject=Practical%20query&amp;cc=hod@example.com">Email with subject and CC</a></p>
+        <p>Telephone link: <a href="tel:+912000000000">+91 20 0000 0000</a></p>
+      </section>
+      <section id="bookmark">
+        <h2>4. Bookmark links</h2>
+        <p>A bookmark link points to an element&rsquo;s <code>id</code> on the same page using <code>#id</code>, or on another page using <code>page.html#id</code>.</p>
+        <p><a href="lab-04-lists.html#solution">Jump to the solution on the Lists page</a></p>
+        <p style="margin-top: 60vh">This paragraph is far down the page so the jump is visible.</p>
+        <p><a href="#top">&uarr; Back to top</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

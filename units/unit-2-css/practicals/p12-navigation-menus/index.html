@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 12: Style navigation menus: a horizontal menu with hover/active states, a dropdown menu, a vertical sidebar menu and a responsive mobile menu (n">
+  <title>Navigation menus · Unit 2 · CSS · Practical 12</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 12</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p11-styling-tables/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p13-cards-and-components/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 12</p>
+      <h1 id="brief-title">Navigation menus</h1>
+      <figure class="question">
+        <blockquote><p>Style navigation menus: a horizontal menu with hover/active states, a dropdown menu, a vertical sidebar menu and a responsive mobile menu (no JavaScript).</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>list-style: none</code></li><li><code>display: flex</code></li><li><code>:hover / :focus-within</code></li><li><code>aria-current</code></li><li><code>&lt;details&gt; mobile menu</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>1. Horizontal menu with dropdown</h2>
+      <nav class="hmenu" aria-label="Demo main menu">
+        <ul>
+          <li><a href="#" aria-current="page">Home</a></li>
+          <li class="has-sub"><a href="#" aria-haspopup="true">Courses &#9662;</a>
+            <ul class="sub">
+              <li><a href="#">MCA</a></li><li><a href="#">MBA</a></li><li><a href="#">BCA</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <h2>2. Vertical sidebar menu</h2>
+      <nav class="vmenu" aria-label="Demo sidebar">
+        <ul>
+          <li><a href="#">Dashboard</a></li>
+          <li><a href="#" aria-current="page">Assignments</a></li>
+          <li><a href="#">Lab Sessions</a></li>
+          <li><a href="#">Results</a></li>
+        </ul>
+      </nav>
+
+      <h2>3. Responsive menu</h2>
+      <p>Below 700px wide, the links collapse into a &ldquo;Menu&rdquo; button built with <code>&lt;details&gt;</code> (keyboard accessible, no JavaScript).</p>
+      <nav class="rmenu" aria-label="Demo responsive menu">
+        <a class="brand" href="#">Campus</a>
+        <details>
+          <summary>Menu</summary>
+          <ul><li><a href="#">Home</a></li><li><a href="#">Events</a></li><li><a href="#">Clubs</a></li><li><a href="#">Contact</a></li></ul>
+        </details>
+      </nav>
+
+      <h2>4. Breadcrumb and pagination</h2>
+      <nav class="crumb" aria-label="Demo breadcrumb"><ol><li><a href="#">Home</a></li><li><a href="#">Courses</a></li><li aria-current="page">MCA</li></ol></nav>
+      <nav class="pages" aria-label="Demo pagination"><a href="#">&laquo;</a><a href="#">1</a><a href="#" aria-current="page">2</a><a href="#">3</a><a href="#">&raquo;</a></nav>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>On wide screens the <code>&lt;details&gt;</code> menu&rsquo;s summary is hidden and its list is forced visible. Browsers that do not render closed details content keep the Menu button, which still works.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 5: Demonstrate margin, padding, borders, width and height, and the CSS box model (content-box vs border-box).">
+  <title>The CSS box model · Unit 2 · CSS · Practical 5</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p04-typography-and-fonts/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p06-flow-and-positioning/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 5</p>
+      <h1 id="brief-title">The CSS box model</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate margin, padding, borders, width and height, and the CSS box model (content-box vs border-box).</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>margin</code></li><li><code>padding</code></li><li><code>border</code></li><li><code>width / height</code></li><li><code>box-sizing</code></li><li><code>margin collapsing</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Anatomy of a box</h2>
+      <div class="anatomy" aria-label="Diagram: margin, border, padding, content">
+        <div class="m"><span>margin</span>
+          <div class="b"><span>border</span>
+            <div class="pd"><span>padding</span>
+              <div class="c">content<br>200 &times; 60</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h2>content-box vs border-box</h2>
+      <p>Both boxes have <code>width: 240px; padding: 20px; border: 10px</code>.</p>
+      <div class="sizing content">content-box &rarr; rendered width 300px</div>
+      <div class="sizing border">border-box &rarr; rendered width 240px</div>
+
+      <h2>Borders</h2>
+      <div class="borders">
+        <div style="border-style: solid">solid</div><div style="border-style: dashed">dashed</div>
+        <div style="border-style: dotted">dotted</div><div style="border-style: double">double</div>
+        <div style="border-style: groove">groove</div><div style="border-style: ridge">ridge</div>
+        <div class="rounded">border-radius</div><div class="one-side">border-left only</div>
+      </div>
+
+      <h2>Margin collapsing</h2>
+      <div class="collapse"><p class="a">margin-bottom: 30px</p><p class="b">margin-top: 20px</p></div>
+      <p>The gap between the two blocks is 30px, not 50px &mdash; vertical margins collapse to the larger value.</p>
+
+      <h2>Width, height, min and max</h2>
+      <div class="minmax">max-width: 400px; min-height: 80px. Resize the window: this box never grows wider than 400px.</div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Open DevTools (<kbd>F12</kbd>) &rarr; Elements &rarr; Computed to see the box-model diagram for any element.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

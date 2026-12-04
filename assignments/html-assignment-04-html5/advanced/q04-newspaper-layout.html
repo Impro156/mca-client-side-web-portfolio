@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q4: Design a newspaper layout using &lt;section&gt;, &lt;article&gt;, and &lt;aside&gt; with proper structure.">
+  <title>Newspaper layout · HTML Assignment 4 · Advanced · Q4</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.masthead { text-align: center; border-bottom: 4px double #111; margin-bottom: 1rem; font-family: Georgia, serif; }
+.masthead h2 { font-size: clamp(1.5rem, 5vw, 2.5rem); letter-spacing: .08em; margin: 0; }
+.paper { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; font-family: Georgia, serif; }
+.paper section, .paper aside { border-right: 1px solid #ccc; padding-right: 1rem; }
+.paper aside { border: 0; background: #f4f1e8; padding: .5rem; }
+.paper h3 { text-transform: uppercase; border-bottom: 1px solid #111; font-size: 1rem; }
+.cols2 { column-count: 2; column-gap: 1rem; text-align: justify; }
+@media (max-width: 700px) { .paper { grid-template-columns: 1fr; } .cols2 { column-count: 1; } .paper section { border: 0; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q03-figure-thumbnail-gallery.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q05-svg-sunset-scene.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q4</p>
+      <h1 id="brief-title">Newspaper layout</h1>
+      <figure class="question">
+        <blockquote><p>Design a newspaper layout using &lt;section&gt;, &lt;article&gt;, and &lt;aside&gt; with proper structure.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 4</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;section&gt;</code></li><li><code>&lt;article&gt;</code></li><li><code>&lt;aside&gt;</code></li><li><code>CSS columns</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <header class="masthead"><h2>THE PUNE CHRONICLE</h2><p>Thursday, <time datetime="2026-11-19">19 November 2026</time> &middot; Price &#8377;5</p></header>
+      <div class="paper">
+        <section aria-labelledby="h-city">
+          <h3 id="h-city">City</h3>
+          <article><h4>Metro line 3 trial run completed</h4><p class="cols2">The new line connecting Hinjawadi to Shivajinagar completed its first full trial run on Wednesday. Officials expect commercial operations to begin early next year after safety certification. Commuters from the IT corridor are expected to save up to forty minutes each day.</p></article>
+          <article><h4>Ganeshkhind road widening</h4><p>Work on the flyover is 70% complete.</p></article>
+        </section>
+        <section aria-labelledby="h-edu">
+          <h3 id="h-edu">Education</h3>
+          <article><h4>MCA students build accessible websites</h4><p>A student team built a screen-reader friendly portal for a local NGO.</p></article>
+        </section>
+        <aside>
+          <h3>Weather</h3><p>29&deg;C / 14&deg;C, clear.</p>
+          <h3>Quote of the day</h3><p><q>Simplicity is the soul of efficiency.</q></p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

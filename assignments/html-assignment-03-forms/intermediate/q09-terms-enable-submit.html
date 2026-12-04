@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Intermediate · Q9: Create a form that disables the submit button until terms &amp; conditions are checked.">
+  <title>Submit disabled until terms accepted · HTML Assignment 3 · Intermediate · Q9</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Intermediate Q9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q08-profession-dropdown.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q10-address-fieldset.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Intermediate · Q9</p>
+      <h1 id="brief-title">Submit disabled until terms accepted</h1>
+      <figure class="question">
+        <blockquote><p>Create a form that disables the submit button until terms &amp; conditions are checked.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Intermediate question 9</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>disabled</code></li><li><code>change event</code></li><li><code>checkbox</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo>
+      <p class="row"><label for="t-name">Name</label>
+        <input type="text" id="t-name" name="name"></p>
+      <p><label><input type="checkbox" id="terms" name="terms" value="accepted"> I agree to the terms &amp; conditions</label></p>
+      <button type="submit" id="terms-submit" disabled>Submit</button>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+  <script src="../js/terms-enable-submit.js"></script>
+</body>
+</html>

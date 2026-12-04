@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Illustration of a smartwatch">
+<title>Illustration of a smartwatch</title>
+<rect width="640" height="400" fill="#f1f0f6"/>
+<rect x="285" y="40" width="70" height="320" rx="20" fill="#3a4fb8"/><rect x="245" y="120" width="150" height="160" rx="34" fill="#1d1c1a"/><text x="320" y="210" text-anchor="middle" font-family="Consolas, monospace" font-size="34" fill="#7ee0b0">10:42</text><rect x="0" y="354" width="640" height="46" fill="#ffffff" opacity=".82"/><text x="24" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#1d1c1a">Smartwatch</text>
+</svg>

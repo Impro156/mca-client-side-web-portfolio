@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 9: Create following table structure using HTML: Patient ID, Patient Name, Age, Gender, Doctor, Room No., Status — with the Doctor cell merged f">
+  <title>Hospital patient details · Lab Session 2 · Exercise 9</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.patients th[rowspan], .patients tbody th { vertical-align: middle; background: #f4f1e8; } .patients .in { color: #0b6e4f; font-weight: 600; } .patients .out { color: #8a3b12; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex08-resource-links-table.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex10-nested-table-1.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 9</p>
+      <h1 id="brief-title">Hospital patient details</h1>
+      <figure class="question">
+        <blockquote><p>Create following table structure using HTML: Patient ID, Patient Name, Age, Gender, Doctor, Room No., Status — with the Doctor cell merged for patients under the same doctor.</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>rowspan</code></li><li><code>status styling</code></li><li><code>&lt;caption&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Hospital patient details" tabindex="0">
+      <table class="patients">
+        <caption>Hospital Patient Details</caption>
+        <thead>
+          <tr><th scope="col">Patient ID</th><th scope="col">Patient Name</th><th scope="col">Age</th><th scope="col">Gender</th><th scope="col">Doctor</th><th scope="col">Room No.</th><th scope="col">Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>P101</td><td>Rahul</td><td>35</td><td>M</td><th scope="rowgroup" rowspan="3">Dr. Sharma</th><td>201</td><td class="in">Admitted</td></tr>
+          <tr><td>P102</td><td>Akash</td><td>55</td><td>M</td><td>207</td><td class="in">Admitted</td></tr>
+          <tr><td>P103</td><td>Reena</td><td>41</td><td>F</td><td>402</td><td class="out">Discharged</td></tr>
+          <tr><td>P104</td><td>Sneha</td><td>42</td><td>F</td><th scope="rowgroup" rowspan="2">Dr. Patil</th><td>205</td><td class="out">Discharged</td></tr>
+          <tr><td>P105</td><td>Prakash</td><td>87</td><td>M</td><td>310</td><td class="in">Admitted</td></tr>
+          <tr><td>P106</td><td>Amit</td><td>28</td><td>M</td><th scope="row">Dr. Joshi</th><td>210</td><td class="in">Admitted</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The merged cells follow the supplied table: Dr. Sharma spans 3 patients, Dr. Patil spans 2, Dr. Joshi has 1. In the Word file the Patient Name and Age cells were widened with column spans only for spacing; that does not change the data, so the HTML keeps one column each so headings line up with their values.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

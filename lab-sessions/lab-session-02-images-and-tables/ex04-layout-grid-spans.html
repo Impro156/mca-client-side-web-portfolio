@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 4: Create following table structure using HTML: the supplied 4-row layout grid that mixes merged rows (rowspan) and merged columns (colspan).">
+  <title>Table layout with row and column spans · Lab Session 2 · Exercise 4</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.grid-demo td { text-align: center; vertical-align: middle; min-width: 4.5rem; height: 3.5rem; } .grid-demo small { color: #666; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex03-department-semester-merged.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex05-class-timetable.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 4</p>
+      <h1 id="brief-title">Table layout with row and column spans</h1>
+      <figure class="question">
+        <blockquote><p>Create following table structure using HTML: the supplied 4-row layout grid that mixes merged rows (rowspan) and merged columns (colspan).</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>colspan</code></li><li><code>rowspan</code></li><li><code>8-column grid</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Layout grid" tabindex="0">
+      <table class="grid-demo">
+        <caption>Supplied layout reproduced on an 8-column grid (cell labels show the spans)</caption>
+        <tbody>
+          <tr><td rowspan="2">A<br><small>rowspan 2</small></td><td colspan="2" rowspan="2">B<br><small>colspan 2, rowspan 2</small></td><td colspan="2">C<br><small>colspan 2</small></td><td colspan="3">D<br><small>colspan 3</small></td></tr>
+          <tr><td colspan="2">E<br><small>colspan 2</small></td><td colspan="2">F<br><small>colspan 2</small></td><td>G</td></tr>
+          <tr><td colspan="2">H<br><small>colspan 2</small></td><td colspan="2">I<br><small>colspan 2</small></td><td colspan="2" rowspan="2">J<br><small>colspan 2, rowspan 2</small></td><td colspan="2">K<br><small>colspan 2</small></td></tr>
+          <tr><td colspan="2">L<br><small>colspan 2</small></td><td colspan="2">M<br><small>colspan 2</small></td><td colspan="2">N<br><small>colspan 2</small></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The teacher&rsquo;s document contains this table as an empty layout. Every row adds up to 8 grid columns: row 1 = 1 + 2 + 2 + 3, row 2 = (A) + (B) + 2 + 2 + 1, rows 3&ndash;4 = 2 + 2 + 2 + 2. Letters are added only so the merged areas are visible.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

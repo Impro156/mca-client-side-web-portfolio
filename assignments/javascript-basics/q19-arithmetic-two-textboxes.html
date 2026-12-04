@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q19: Create a web page with two text boxes and JavaScript functions to perform addition, subtraction, multiplication, and division.">
+  <title>Arithmetic with two text boxes · JavaScript Basics · Q19</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q19</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q18-maximum-of-two-numbers.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q20-student-registration-validation.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q19</p>
+      <h1 id="brief-title">Arithmetic with two text boxes</h1>
+      <figure class="question">
+        <blockquote><p>Create a web page with two text boxes and JavaScript functions to perform addition, subtraction, multiplication, and division.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 19</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>functions</code></li><li><code>parseFloat</code></li><li><code>division by zero</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <p class="row"><label for="a1">Number 1</label><input type="text" id="a1" inputmode="decimal"></p>
+      <p class="row"><label for="a2">Number 2</label><input type="text" id="a2" inputmode="decimal"></p>
+      <p>
+        <button type="button" onclick="calculate('add')">Add</button>
+        <button type="button" onclick="calculate('subtract')">Subtract</button>
+        <button type="button" onclick="calculate('multiply')">Multiply</button>
+        <button type="button" onclick="calculate('divide')">Divide</button>
+      </p>
+      <p id="ar-out" class="output" aria-live="polite"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q19-arithmetic-two-textboxes.js"></script>
+</body>
+</html>

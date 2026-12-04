@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 2: Demonstrate CSS rule syntax and the element, class, ID, universal, grouping, attribute and pseudo-class selectors (plus combinators and pseu">
+  <title>CSS syntax and selectors · Unit 2 · CSS · Practical 2</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 2</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p01-applying-css/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p03-colors-and-backgrounds/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 2</p>
+      <h1 id="brief-title">CSS syntax and selectors</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate CSS rule syntax and the element, class, ID, universal, grouping, attribute and pseudo-class selectors (plus combinators and pseudo-elements).</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>selector { property: value; }</code></li><li><code>p</code></li><li><code>.class</code></li><li><code>#id</code></li><li><code>*</code></li><li><code>h3, h4</code></li><li><code>[attr]</code></li><li><code>:hover :nth-child()</code></li><li><code>::first-letter</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <pre class="syntax"><code><span class="sel">p.note</span> {
+        <span class="prop">color</span>: <span class="val">#0b6e4f</span>;   /* declaration = property: value */
+      }</code></pre>
+
+      <div class="grid">
+        <section class="sample">
+          <h3>Element selector &mdash; <code>p</code></h3>
+          <p>Every paragraph in this card is dark brown and justified.</p>
+        </section>
+        <section class="sample">
+          <h3>Class selector &mdash; <code>.highlight</code></h3>
+          <p>Normal text and <span class="highlight">highlighted text</span> that reuses one class <span class="highlight">many times</span>.</p>
+        </section>
+        <section class="sample">
+          <h3>ID selector &mdash; <code>#unique</code></h3>
+          <p id="unique">Only one element on a page can have this id.</p>
+        </section>
+        <section class="sample universal">
+          <h3>Universal selector &mdash; <code>*</code></h3>
+          <p>Inside this card <code>.universal *</code> gives <em>every</em> element a dashed outline.</p>
+        </section>
+        <section class="sample">
+          <h3>Grouping &mdash; <code>h4, h5</code></h3>
+          <h4>Heading four</h4>
+          <h5>Heading five</h5>
+        </section>
+        <section class="sample">
+          <h3>Attribute selectors</h3>
+          <p><a href="https://developer.mozilla.org/">External link</a> &middot; <a href="#solution">Internal link</a> &middot; <a href="../../../../assets/docs/css-selectors-cheatsheet.pdf">PDF link</a></p>
+          <p><input type="text" placeholder="type=text"> <input type="email" placeholder="type=email"> <input type="text" required placeholder="[required]"></p>
+        </section>
+        <section class="sample">
+          <h3>Pseudo-classes</h3>
+          <ul class="pc">
+            <li>:first-child</li><li>:nth-child(even)</li><li>odd</li><li>even</li><li>:last-child</li>
+          </ul>
+          <p><button type="button" class="hover-btn">Hover / focus me</button></p>
+        </section>
+        <section class="sample">
+          <h3>Combinators &amp; pseudo-elements</h3>
+          <div class="parent"><p>Child paragraph (<code>.parent &gt; p</code>)</p><div><p>Grand-child paragraph (descendant only)</p></div></div>
+          <p class="dropcap">Pseudo-element <code>::first-letter</code> creates a drop-cap and <code>::after</code> adds the arrow.</p>
+        </section>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Every rule in <code>style.css</code> starts with <code>.demo</code> so that it styles only the solution box, not the lab-sheet frame around it.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

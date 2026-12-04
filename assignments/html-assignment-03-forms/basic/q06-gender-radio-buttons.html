@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Basic · Q6: Create a form with radio buttons for selecting gender (Male/Female).">
+  <title>Gender radio buttons · HTML Assignment 3 · Basic · Q6</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Basic Q6</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q05-reset-button.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q07-hobby-checkboxes.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Basic · Q6</p>
+      <h1 id="brief-title">Gender radio buttons</h1>
+      <figure class="question">
+        <blockquote><p>Create a form with radio buttons for selecting gender (Male/Female).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Basic question 6</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>type=&quot;radio&quot;</code></li><li><code>same name</code></li><li><code>&lt;fieldset&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo>
+      <fieldset>
+        <legend>Gender</legend>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+      </fieldset>
+      <p><button type="submit">Submit</button></p>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Radio buttons that share the same <code>name</code> form one group, so only one can be selected.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>

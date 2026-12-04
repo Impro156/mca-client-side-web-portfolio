@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Intermediate · Q14: Make a form with a reset button and test clearing inputs.">
+  <title>Reset button test · HTML Assignment 3 · Intermediate · Q14</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Intermediate Q14</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q13-confirm-password.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q15-newsletter-signup.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Intermediate · Q14</p>
+      <h1 id="brief-title">Reset button test</h1>
+      <figure class="question">
+        <blockquote><p>Make a form with a reset button and test clearing inputs.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Intermediate question 14</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>type=&quot;reset&quot;</code></li><li><code>default values</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo>
+      <p class="row"><label for="rt-name">Name</label>
+        <input type="text" id="rt-name" name="name" value="Default Name"></p>
+      <p class="row"><label for="rt-course">Course</label>
+        <select id="rt-course" name="course"><option>MCA</option><option selected>MBA</option><option>BCA</option></select></p>
+      <p><label><input type="checkbox" name="hostel" value="yes" checked> Needs hostel</label></p>
+      <button type="reset">Reset</button> <button type="submit">Submit</button>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p><strong>Test:</strong> change every field, then press Reset. Fields return to their <em>default</em> values (the <code>value</code>, <code>selected</code> and <code>checked</code> attributes), not necessarily to empty.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>

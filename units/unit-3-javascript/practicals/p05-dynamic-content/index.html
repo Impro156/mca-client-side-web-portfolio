@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 5: Build a page whose content is generated and updated from JavaScript data: render a list of course cards, filter by search text and category,">
+  <title>Dynamic content manipulation · Unit 3 · JavaScript · Practical 5</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.toolbar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+.course-cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .75rem; }
+.cc { border: 1px solid #e3e0d8; border-radius: 8px; padding: .75rem; background: #fbfaf7; }
+.cc .code { font: 700 .8rem ui-monospace, Consolas, monospace; color: #8a6a00; }
+.cc h3 { margin: .25rem 0; font-size: 1rem; }
+.cc .meta { margin: 0; color: #555; font-size: .875rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p04-dom-select-and-modify/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p06-event-handling/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 5</p>
+      <h1 id="brief-title">Dynamic content manipulation</h1>
+      <figure class="question">
+        <blockquote><p>Build a page whose content is generated and updated from JavaScript data: render a list of course cards, filter by search text and category, sort, and show live counts.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>array → DOM rendering</code></li><li><code>input events</code></li><li><code>filter / sort</code></li><li><code>template elements</code></li><li><code>live region</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="toolbar">
+        <label for="dc-q">Search</label> <input id="dc-q" type="search" placeholder="e.g. java">
+        <label for="dc-cat">Category</label>
+        <select id="dc-cat"><option value="all">All</option><option>Core</option><option>Lab</option><option>Skill</option></select>
+        <label for="dc-sort">Sort by</label>
+        <select id="dc-sort"><option value="code">Code</option><option value="title">Title</option><option value="credits">Credits</option></select>
+      </div>
+      <p id="dc-count" role="status"></p>
+      <ul id="dc-list" class="course-cards"></ul>
+      <template id="dc-card">
+        <li class="cc"><span class="code"></span><h3 class="title"></h3><p class="meta"></p></li>
+      </template>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

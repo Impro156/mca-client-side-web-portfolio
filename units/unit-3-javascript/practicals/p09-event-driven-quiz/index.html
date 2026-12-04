@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 9: Build an event-driven web application: a timed multiple-choice quiz that reacts to clicks, keyboard shortcuts and timers, gives instant feed">
+  <title>Event-driven web application: quiz · Unit 3 · JavaScript · Practical 9</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.quiz { max-width: 36rem; border: 1px solid #e3e0d8; border-radius: 12px; padding: 1rem 1.25rem; background: #fbfaf7; }
+.q-head { display: flex; justify-content: space-between; font: 600 .85rem ui-monospace, Consolas, monospace; color: #555; }
+.q-opts { padding-left: 1.5rem; }
+.q-opts li { margin: .35rem 0; }
+.demo .q-opts button { width: 100%; text-align: left; padding: .55rem .75rem; background: #fff; }
+.demo .q-opts button.right { background: #d7f3e3; border-color: #0b6e4f; }
+.demo .q-opts button.wrong { background: #fdecea; border-color: #b42318; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p08-todo-list-app/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 9</p>
+      <h1 id="brief-title">Event-driven web application: quiz</h1>
+      <figure class="question">
+        <blockquote><p>Build an event-driven web application: a timed multiple-choice quiz that reacts to clicks, keyboard shortcuts and timers, gives instant feedback and shows a score summary.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>state object</code></li><li><code>click &amp; keydown events</code></li><li><code>setInterval timer</code></li><li><code>dynamic rendering</code></li><li><code>aria-live feedback</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div id="quiz" class="quiz">
+        <div class="q-head"><span id="qz-progress">Question 1 of 6</span><span id="qz-timer" aria-live="off">15 s</span></div>
+        <h2 id="qz-question">Press Start to begin</h2>
+        <ol id="qz-options" class="q-opts" type="A"></ol>
+        <p id="qz-feedback" role="status"></p>
+        <p><button type="button" id="qz-start">Start quiz</button> <button type="button" id="qz-next" hidden>Next &rarr;</button></p>
+        <p><small>Keyboard: press <kbd>1</kbd>&ndash;<kbd>4</kbd> to answer, <kbd>Enter</kbd> for next.</small></p>
+      </div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

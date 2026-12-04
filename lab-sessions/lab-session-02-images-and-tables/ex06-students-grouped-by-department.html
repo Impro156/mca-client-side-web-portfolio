@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 6: Create a table representing students grouped according to departments.">
+  <title>Students grouped by department · Lab Session 2 · Exercise 6</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 6</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex05-class-timetable.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex07-student-marks-table.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 6</p>
+      <h1 id="brief-title">Students grouped by department</h1>
+      <figure class="question">
+        <blockquote><p>Create a table representing students grouped according to departments.</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>rowspan</code></li><li><code>&lt;tbody&gt; per group</code></li><li><code>scope=&quot;rowgroup&quot;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Students grouped by department" tabindex="0">
+      <table>
+        <caption>Students grouped according to departments</caption>
+        <thead>
+          <tr><th scope="col">Department</th><th scope="col">Student ID</th><th scope="col">Student Name</th><th scope="col">Semester</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="3">MCA</th><td>101</td><td>A</td><td>II</td></tr>
+          <tr><td>102</td><td>B</td><td>II</td></tr>
+          <tr><td>103</td><td>C</td><td>II</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">MBA</th><td>201</td><td>D</td><td>II</td></tr>
+          <tr><td>202</td><td>E</td><td>II</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Each department is its own <code>&lt;tbody&gt;</code> row group and the department name is a row-group header, which helps screen readers announce the grouping.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

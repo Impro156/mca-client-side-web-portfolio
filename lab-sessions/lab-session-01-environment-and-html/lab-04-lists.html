@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 4: Create ordered, unordered and description lists for a course curriculum">
+  <title>Lists · Lab Session 1 · Lab 4</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-03-text-formatting.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-05-hyperlinks.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 4</p>
+      <h1 id="brief-title">Lists</h1>
+      <figure class="question">
+        <blockquote><p>Create ordered, unordered and description lists for a course curriculum</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 4</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;ol type start&gt;</code></li><li><code>&lt;ul&gt;</code></li><li><code>&lt;dl&gt; &lt;dt&gt; &lt;dd&gt;</code></li><li><code>nested lists</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>MCA Course Curriculum</h2>
+      <h3>Ordered list &mdash; Semester I courses (by course code)</h3>
+      <ol start="101">
+        <li>Object Oriented Programming using Java</li>
+        <li>Applied Database Management Systems (Oracle)</li>
+        <li>Computer Organization and Architecture</li>
+        <li>Lab on Object Oriented Programming using Java</li>
+        <li>Client-Side Web Development</li>
+        <li>Python Programming</li>
+        <li>Soft Skills for Computing Professionals</li>
+        <li>Organizational Behaviour</li>
+        <li>Open Course</li>
+      </ol>
+
+      <h3>Ordered list with Roman numerals &mdash; Units of Client-Side Web Development</h3>
+      <ol type="I">
+        <li>Web Fundamentals, HTML5 &amp; Web Forms
+          <ol type="a">
+            <li>Internet and WWW</li>
+            <li>HTML5 document structure</li>
+            <li>Forms and validation</li>
+          </ol>
+        </li>
+        <li>CSS3 &amp; Responsive Web Design</li>
+        <li>JavaScript Programming and DOM Manipulation</li>
+        <li>React.js Fundamentals and Component Development</li>
+      </ol>
+
+      <h3>Unordered list &mdash; Tools used in the lab</h3>
+      <ul>
+        <li>Visual Studio Code
+          <ul style="list-style-type: circle">
+            <li>Live Server</li>
+            <li>Prettier</li>
+          </ul>
+        </li>
+        <li>Google Chrome DevTools</li>
+        <li>Git and GitHub</li>
+      </ul>
+
+      <h3>Description list &mdash; Course terms</h3>
+      <dl>
+        <dt>Credit</dt><dd>A unit of academic workload. Course 105 carries 3 credits.</dd>
+        <dt>IA</dt><dd>Internal Assessment &mdash; 50 marks.</dd>
+        <dt>UE</dt><dd>University Examination &mdash; 50 marks.</dd>
+        <dt>CO</dt><dd>Course Outcome &mdash; what the student can do after the course.</dd>
+      </dl>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

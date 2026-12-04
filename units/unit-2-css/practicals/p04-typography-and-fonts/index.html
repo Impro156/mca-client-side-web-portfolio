@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 4: Demonstrate fonts and typography: font families and fallbacks, sizes and units, weight, style, line-height, spacing, alignment, decoration a">
+  <title>Fonts and typography · Unit 2 · CSS · Practical 4</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p03-colors-and-backgrounds/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p05-box-model/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 4</p>
+      <h1 id="brief-title">Fonts and typography</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate fonts and typography: font families and fallbacks, sizes and units, weight, style, line-height, spacing, alignment, decoration and transformation.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>font-family stacks</code></li><li><code>rem / em / px</code></li><li><code>font-weight</code></li><li><code>line-height</code></li><li><code>letter-spacing</code></li><li><code>text-transform</code></li><li><code>clamp()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2 class="fluid">Fluid heading using clamp()</h2>
+      <h3>Font families</h3>
+      <p class="serif">Serif &mdash; Georgia, &ldquo;Times New Roman&rdquo;, serif</p>
+      <p class="sans">Sans-serif &mdash; system-ui, Segoe UI, Roboto, Arial</p>
+      <p class="mono">Monospace &mdash; Consolas, &ldquo;Courier New&rdquo;, monospace</p>
+      <p class="cursive">Cursive &mdash; &ldquo;Comic Sans MS&rdquo;, cursive</p>
+
+      <h3>Size units</h3>
+      <p class="px">16px (absolute)</p>
+      <p class="rem">1.25rem (relative to the root font size)</p>
+      <div class="em-parent">Parent is 20px <span class="em">&rarr; 1.5em of parent = 30px</span></div>
+
+      <h3>Weight, style and decoration</h3>
+      <p><span class="w300">300 light</span> &middot; <span class="w400">400 normal</span> &middot; <span class="w700">700 bold</span> &middot; <span class="ital">italic</span> &middot; <span class="under">underline</span> &middot; <span class="strike">line-through</span> &middot; <span class="over">overline</span></p>
+
+      <h3>Transform and spacing</h3>
+      <p class="upper">uppercase text</p>
+      <p class="caps">capitalize every word</p>
+      <p class="small-caps">Small Caps Variant</p>
+      <p class="tracking">Letter spacing 0.2em</p>
+      <p class="words">Word spacing makes gaps between words</p>
+
+      <h3>Line height and alignment</h3>
+      <p class="tight">line-height: 1.1 &mdash; Text set too tightly is hard to read when it wraps across several lines, as this example shows on narrow screens.</p>
+      <p class="loose">line-height: 1.8 &mdash; Comfortable line spacing improves readability for long paragraphs and is recommended for body text.</p>
+      <p class="center">text-align: center</p>
+      <p class="right">text-align: right</p>
+      <p class="shadow">text-shadow</p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio web page built using only HTML — Lab 16.">
+  <title>[Student Name] · Portfolio (Lab 16, HTML only)</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<p><a href="../index.html">&larr; Back to Lab Session 1</a></p>
+<header>
+  <h1>[Student Name]</h1>
+  <p><img src="../../../assets/img/avatar-placeholder.svg" alt="Profile picture of [Student Name]" width="120" height="120"></p>
+  <p><em>MCA Student &middot; Aspiring Front-End Developer</em></p>
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#education">Education</a> |
+    <a href="#skills">Skills</a> |
+    <a href="#projects">Projects</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+  <hr>
+</header>
+<main>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a first-year MCA student at Bharati Vidyapeeth (Deemed to be University), IMED, Pune. I enjoy building clean, accessible web pages and learning how the web works. [Add two or three lines about yourself.]</p>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <table border="1">
+      <caption>Academic record</caption>
+      <thead><tr><th scope="col">Qualification</th><th scope="col">Institution</th><th scope="col">Year</th><th scope="col">Score</th></tr></thead>
+      <tbody>
+        <tr><td>MCA (pursuing)</td><td>BVDU IMED, Pune</td><td>2026&ndash;2028</td><td>&ndash;</td></tr>
+        <tr><td>[Graduation degree]</td><td>[College]</td><td>[Year]</td><td>[%]</td></tr>
+        <tr><td>HSC</td><td>[Junior college]</td><td>[Year]</td><td>[%]</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <dt>Web</dt><dd>HTML5, CSS3, JavaScript (learning)</dd>
+      <dt>Programming</dt><dd>Java, Python</dd>
+      <dt>Databases</dt><dd>Oracle SQL</dd>
+      <dt>Tools</dt><dd>VS Code, Git, GitHub, Chrome DevTools</dd>
+    </dl>
+    <p>HTML <progress value="80" max="100">80%</progress> &nbsp; CSS <progress value="55" max="100">55%</progress> &nbsp; JavaScript <progress value="40" max="100">40%</progress></p>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <h3><a href="../lab-17-college-website/index.html">College Website</a></h3>
+      <p>A four-page website (Home, About, Courses, Contact) built with HTML only.</p>
+    </article>
+    <article>
+      <h3><a href="../lab-18-product-catalogue/index.html">Product Catalogue</a></h3>
+      <p>An e-commerce product catalogue using tables, figures and forms.</p>
+    </article>
+    <article>
+      <h3><a href="../lab-19-capstone-travel-agency/index.html">Travel Agency Website</a></h3>
+      <p>Capstone multi-page site combining every HTML concept from Lab Session 1.</p>
+    </article>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <address>
+      Email: <a href="mailto:student@example.com">student@example.com</a><br>
+      GitHub: <a href="https://github.com/">github.com/[your-username]</a><br>
+      Pune, Maharashtra, India
+    </address>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Send me a message</legend>
+        <p><label for="pf-name">Name</label><br><input type="text" id="pf-name" name="name" required></p>
+        <p><label for="pf-email">Email</label><br><input type="email" id="pf-email" name="email" required></p>
+        <p><label for="pf-msg">Message</label><br><textarea id="pf-msg" name="message" rows="4" cols="40" required></textarea></p>
+        <p><button type="submit">Send</button></p>
+      </fieldset>
+    </form>
+  </section>
+</main>
+<footer>
+  <hr>
+  <p>&copy; 2026 [Student Name] &middot; Built with HTML only (Lab 16)</p>
+</footer>
+</body>
+</html>

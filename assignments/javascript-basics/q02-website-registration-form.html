@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q2: Design a registration form for a website using HTML and JavaScript.">
+  <title>Website registration form · JavaScript Basics · Q2</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q2</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q01-online-examination-form.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q03-hospital-registration-form.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q2</p>
+      <h1 id="brief-title">Website registration form</h1>
+      <figure class="question">
+        <blockquote><p>Design a registration form for a website using HTML and JavaScript.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 2</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>form validation</code></li><li><code>regular expressions</code></li><li><code>error messages</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="reg" novalidate>
+        <p class="row"><label for="rg-user">Username</label><input type="text" id="rg-user" autocomplete="username">
+          <span class="msg-error" data-for="rg-user"></span></p>
+        <p class="row"><label for="rg-email">Email</label><input type="email" id="rg-email" autocomplete="email">
+          <span class="msg-error" data-for="rg-email"></span></p>
+        <p class="row"><label for="rg-pass">Password</label><input type="password" id="rg-pass" autocomplete="new-password">
+          <span class="msg-error" data-for="rg-pass"></span></p>
+        <p class="row"><label for="rg-cpass">Confirm password</label><input type="password" id="rg-cpass" autocomplete="new-password">
+          <span class="msg-error" data-for="rg-cpass"></span></p>
+        <p class="row"><label for="rg-dob">Date of birth</label><input type="date" id="rg-dob">
+          <span class="msg-error" data-for="rg-dob"></span></p>
+        <p><label><input type="checkbox" id="rg-terms"> I accept the terms of use</label>
+          <span class="msg-error" data-for="rg-terms"></span></p>
+        <button type="submit">Register</button>
+      </form>
+      <div id="rg-out" class="output" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q02-website-registration-form.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 3: Create following table structure using HTML: Department, Student ID, Student Name, Semester — with Department and Semester cells merged vert">
+  <title>Departments with merged semester cells · Lab Session 2 · Exercise 3</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 3</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex02-semester-subjects-table.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex04-layout-grid-spans.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 3</p>
+      <h1 id="brief-title">Departments with merged semester cells</h1>
+      <figure class="question">
+        <blockquote><p>Create following table structure using HTML: Department, Student ID, Student Name, Semester — with Department and Semester cells merged vertically as shown.</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>rowspan (two columns)</code></li><li><code>row groups</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Departments with merged semester cells" tabindex="0">
+      <table>
+        <caption>Students by department (merged Department and Semester cells)</caption>
+        <thead>
+          <tr><th scope="col">Department</th><th scope="col">Student ID</th><th scope="col">Student Name</th><th scope="col">Semester</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="3">MCA</th><td>101</td><td>A</td><td rowspan="2">II</td></tr>
+          <tr><td>102</td><td>B</td></tr>
+          <tr><td>103</td><td>C</td><td rowspan="3">II</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">MBA</th><td>201</td><td>D</td></tr>
+          <tr><td>202</td><td>E</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The second &ldquo;II&rdquo; cell starts in the MCA group and continues into the MBA rows, as in the supplied table. Because a cell cannot cross two <code>&lt;tbody&gt;</code> elements, the browser trims it to the end of its own group; the version below keeps everything in one <code>&lt;tbody&gt;</code> so the span is preserved exactly.</p><div class="table-scroll" role="region" aria-label="Same table in one tbody" tabindex="0">
+<table>
+  <caption>Single-tbody version (exact spans)</caption>
+  <thead><tr><th scope="col">Department</th><th scope="col">Student ID</th><th scope="col">Student Name</th><th scope="col">Semester</th></tr></thead>
+  <tbody>
+    <tr><th scope="row" rowspan="3">MCA</th><td>101</td><td>A</td><td rowspan="2">II</td></tr>
+    <tr><td>102</td><td>B</td></tr>
+    <tr><td>103</td><td>C</td><td rowspan="3">II</td></tr>
+    <tr><th scope="row" rowspan="2">MBA</th><td>201</td><td>D</td></tr>
+    <tr><td>202</td><td>E</td></tr>
+  </tbody>
+</table>
+</div>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

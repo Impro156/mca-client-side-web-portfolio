@@ -1,0 +1,47 @@
+/* Practical 2 — selectors (each rule is scoped to .demo) */
+
+/* Element selector */
+.demo p { color: #4a3424; text-align: justify; }
+
+/* Class selector */
+.demo .highlight { background: #ffe08a; padding: 0 .2em; border-radius: 3px; }
+
+/* ID selector */
+.demo #unique { color: #fff; background: #3a4fb8; padding: .4rem .6rem; border-radius: 4px; }
+
+/* Universal selector (limited to one card) */
+.demo .universal * { outline: 1px dashed #b4441b; }
+
+/* Grouping selector */
+.demo h4, .demo h5 { color: #0b6e4f; margin: .25rem 0; font-family: Georgia, serif; }
+
+/* Attribute selectors */
+.demo a[href^="https"] { color: #0b6e4f; }
+.demo a[href^="https"]::after { content: " \2197"; }
+.demo a[href^="#"] { color: #3a4fb8; }
+.demo a[href$=".pdf"] { color: #b42318; }
+.demo input[type="email"] { border-color: #3a4fb8; }
+.demo input[required] { border: 2px solid #b4441b; }
+
+/* Pseudo-classes */
+.demo .pc { list-style: none; padding: 0; }
+.demo .pc li { padding: .2rem .5rem; }
+.demo .pc li:first-child { font-weight: 700; }
+.demo .pc li:nth-child(even) { background: #f1efe9; }
+.demo .pc li:last-child { color: #b42318; }
+.demo .hover-btn:hover, .demo .hover-btn:focus-visible { background: #0b6e4f; color: #fff; }
+
+/* Combinators */
+.demo .parent > p { border-left: 4px solid #3a4fb8; padding-left: .5rem; }
+.demo .parent div p { font-style: italic; }
+
+/* Pseudo-elements */
+.demo .dropcap::first-letter { float: left; font-size: 2.6em; line-height: .9; margin-right: .3rem; color: #b4441b; font-weight: 700; }
+.demo .dropcap::after { content: " \2192"; color: #b4441b; }
+
+/* layout of the cards (not part of the lesson) */
+.demo .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.demo .sample { border: 1px solid #ddd; border-radius: 8px; padding: .75rem 1rem; }
+.demo .sample h3 { font-size: 1rem; margin-top: 0; }
+.demo .syntax { background: #1d1c1a; color: #f6f4ef; padding: .75rem 1rem; border-radius: 6px; overflow-x: auto; }
+.demo .sel { color: #f2c14e; } .demo .prop { color: #9be3c4; } .demo .val { color: #f7a989; }

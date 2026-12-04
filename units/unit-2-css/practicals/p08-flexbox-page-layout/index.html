@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 8: Design a complete page layout (header, navigation, sidebar, main content with cards, footer) using Flexbox, that rearranges on small screens">
+  <title>Flexbox page layout · Unit 2 · CSS · Practical 8</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 8</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p07-flexbox-fundamentals/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p09-responsive-media-queries/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <div class="ex-main">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 8</p>
+      <h1 id="brief-title">Flexbox page layout</h1>
+      <figure class="question">
+        <blockquote><p>Design a complete page layout (header, navigation, sidebar, main content with cards, footer) using Flexbox, that rearranges on small screens.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>flex: 1 1 18rem</code></li><li><code>flex-wrap</code></li><li><code>margin-left: auto</code></li><li><code>sticky footer</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="page">
+        <header class="top">
+          <a class="logo" href="#">Code<span>Lab</span></a>
+          <nav aria-label="Main">
+            <ul class="menu"><li><a href="#">Home</a></li><li><a href="#">Courses</a></li><li><a href="#">Labs</a></li><li><a href="#">Contact</a></li></ul>
+          </nav>
+          <a class="btn" href="#">Sign in</a>
+        </header>
+        <div class="body">
+          <aside class="side">
+            <h2>Units</h2>
+            <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+          </aside>
+          <main class="content">
+            <h1>Learn by building</h1>
+            <div class="cards">
+              <article class="card"><img src="../../../../assets/img/computer-lab.svg" alt="" width="320" height="200"><h3>HTML Labs</h3><p>19 practicals from first page to capstone.</p></article>
+              <article class="card"><img src="../../../../assets/img/library.svg" alt="" width="320" height="200"><h3>CSS Labs</h3><p>Selectors, box model, Flexbox and media queries.</p></article>
+              <article class="card"><img src="../../../../assets/img/auditorium.svg" alt="" width="320" height="200"><h3>JS Labs</h3><p>DOM, events, validation and mini apps.</p></article>
+            </div>
+          </main>
+        </div>
+        <footer class="foot"><p>&copy; 2026 CodeLab</p><p><a href="#">Privacy</a> &middot; <a href="#">Terms</a></p></footer>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The page is a column flex container (header, body, footer) so the footer sits at the bottom. The body is a row flex container (sidebar + main) that wraps, and the cards share space with <code>flex: 1 1 12rem</code>.</p>
+    </section>
+  </div>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

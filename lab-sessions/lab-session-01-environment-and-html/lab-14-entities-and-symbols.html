@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 14: Create a webpage demonstrating entities, emojis and special symbols">
+  <title>HTML Entities &amp; Symbols · Lab Session 1 · Lab 14</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 14</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-13-iframes.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-15-meta-tags-and-seo.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 14</p>
+      <h1 id="brief-title">HTML Entities &amp; Symbols</h1>
+      <figure class="question">
+        <blockquote><p>Create a webpage demonstrating entities, emojis and special symbols</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 14</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&amp;lt; &amp;gt; &amp;amp;</code></li><li><code>&amp;copy; &amp;reg; &amp;trade;</code></li><li><code>&amp;#8377;</code></li><li><code>&amp;nbsp;</code></li><li><code>emoji (UTF-8)</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Reserved characters</h2>
+      <div class="table-scroll" role="region" aria-label="Entities table" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Result</th><th scope="col">Entity name</th><th scope="col">Entity number</th><th scope="col">Description</th></tr></thead>
+        <tbody>
+          <tr><td>&lt;</td><td><code>&amp;lt;</code></td><td><code>&amp;#60;</code></td><td>Less than</td></tr>
+          <tr><td>&gt;</td><td><code>&amp;gt;</code></td><td><code>&amp;#62;</code></td><td>Greater than</td></tr>
+          <tr><td>&amp;</td><td><code>&amp;amp;</code></td><td><code>&amp;#38;</code></td><td>Ampersand</td></tr>
+          <tr><td>&quot;</td><td><code>&amp;quot;</code></td><td><code>&amp;#34;</code></td><td>Double quote</td></tr>
+          <tr><td>&apos;</td><td><code>&amp;apos;</code></td><td><code>&amp;#39;</code></td><td>Apostrophe</td></tr>
+          <tr><td>[&nbsp;]</td><td><code>&amp;nbsp;</code></td><td><code>&amp;#160;</code></td><td>Non-breaking space</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h2>Special symbols</h2>
+      <div class="table-scroll" role="region" aria-label="Symbols table" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Symbol</th><th scope="col">Code</th><th scope="col">Symbol</th><th scope="col">Code</th></tr></thead>
+        <tbody>
+          <tr><td>&copy;</td><td><code>&amp;copy;</code></td><td>&reg;</td><td><code>&amp;reg;</code></td></tr>
+          <tr><td>&trade;</td><td><code>&amp;trade;</code></td><td>&#8377;</td><td><code>&amp;#8377;</code> (Rupee)</td></tr>
+          <tr><td>&euro;</td><td><code>&amp;euro;</code></td><td>&pound;</td><td><code>&amp;pound;</code></td></tr>
+          <tr><td>&deg;</td><td><code>&amp;deg;</code></td><td>&plusmn;</td><td><code>&amp;plusmn;</code></td></tr>
+          <tr><td>&times;</td><td><code>&amp;times;</code></td><td>&divide;</td><td><code>&amp;divide;</code></td></tr>
+          <tr><td>&frac12;</td><td><code>&amp;frac12;</code></td><td>&ne;</td><td><code>&amp;ne;</code></td></tr>
+          <tr><td>&le;</td><td><code>&amp;le;</code></td><td>&ge;</td><td><code>&amp;ge;</code></td></tr>
+          <tr><td>&infin;</td><td><code>&amp;infin;</code></td><td>&sum;</td><td><code>&amp;sum;</code></td></tr>
+          <tr><td>&pi;</td><td><code>&amp;pi;</code></td><td>&alpha; &beta; &Omega;</td><td><code>&amp;alpha; &amp;beta; &amp;Omega;</code></td></tr>
+          <tr><td>&larr; &rarr; &uarr; &darr;</td><td><code>&amp;larr; &amp;rarr; &amp;uarr; &amp;darr;</code></td><td>&hearts; &spades; &clubs; &diams;</td><td><code>&amp;hearts; &amp;spades; &amp;clubs; &amp;diams;</code></td></tr>
+          <tr><td>&check;</td><td><code>&amp;check;</code></td><td>&#9733;</td><td><code>&amp;#9733;</code></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <h2>Emojis</h2>
+      <p>Emojis are Unicode characters, so they work directly in a UTF-8 page or as numeric references:</p>
+      <p style="font-size: 1.75rem">
+        <span role="img" aria-label="laptop">&#128187;</span>
+        <span role="img" aria-label="books">&#128218;</span>
+        <span role="img" aria-label="graduation cap">&#127891;</span>
+        <span role="img" aria-label="rocket">&#128640;</span>
+        <span role="img" aria-label="thumbs up">&#128077;</span>
+        <span role="img" aria-label="India flag">&#127470;&#127475;</span>
+      </p>
+      <p><code>&amp;#128187;</code> &rarr; &#128187; &nbsp; <code>&amp;#x1F680;</code> &rarr; &#x1F680;</p>
+      <h2>Writing code on a page</h2>
+      <p>To show <code>&lt;p&gt;Hello&lt;/p&gt;</code> instead of a paragraph, the &lt; and &gt; signs must be written as <code>&amp;lt;</code> and <code>&amp;gt;</code>.</p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

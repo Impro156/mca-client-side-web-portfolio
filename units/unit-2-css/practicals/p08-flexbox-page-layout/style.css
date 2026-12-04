@@ -1,0 +1,29 @@
+/* Practical 8 — page layout built only with Flexbox */
+.demo .page { display: flex; flex-direction: column; min-height: 32rem; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; font-family: system-ui, sans-serif; }
+
+.demo .top { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; padding: .75rem 1rem; background: #1d1c1a; }
+.demo .logo { color: #fff; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+.demo .logo span { color: #9be3c4; }
+.demo .menu { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: 0; padding: 0; }
+.demo .menu a { color: #ddd; text-decoration: none; }
+.demo .menu a:hover { color: #fff; text-decoration: underline; }
+.demo .btn { margin-left: auto; background: #9be3c4; color: #1d1c1a; padding: .35rem .9rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+
+.demo .body { display: flex; flex: 1; flex-wrap: wrap; }
+.demo .side { flex: 0 0 12rem; background: #f4f1e8; padding: 1rem; }
+.demo .side h2 { font-size: 1rem; margin-top: 0; }
+.demo .content { flex: 1 1 20rem; padding: 1rem 1.25rem; }
+.demo .content h1 { margin-top: 0; font-size: 1.6rem; }
+
+.demo .cards { display: flex; flex-wrap: wrap; gap: 1rem; }
+.demo .card { flex: 1 1 12rem; border: 1px solid #e3e0d8; border-radius: 8px; overflow: hidden; background: #fff; }
+.demo .card img { display: block; width: 100%; height: auto; }
+.demo .card h3, .demo .card p { margin: .5rem .75rem; }
+
+.demo .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; padding: .5rem 1rem; background: #e9e6df; font-size: .875rem; }
+.demo .foot p { margin: 0; }
+
+@media (max-width: 600px) {
+  .demo .side { flex-basis: 100%; }
+  .demo .btn { margin-left: 0; }
+}

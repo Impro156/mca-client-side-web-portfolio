@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 6: Insert images, resize, align, use image as hyperlink and create image gallery">
+  <title>Images · Lab Session 1 · Lab 6</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.demo .gallery td { text-align: center; border: 0; } .demo .gallery img { border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 6</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-05-hyperlinks.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-07-tables.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 6</p>
+      <h1 id="brief-title">Images</h1>
+      <figure class="question">
+        <blockquote><p>Insert images, resize, align, use image as hyperlink and create image gallery</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 6</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;img src alt&gt;</code></li><li><code>width / height</code></li><li><code>float / align</code></li><li><code>&lt;a&gt;&lt;img&gt;&lt;/a&gt;</code></li><li><code>gallery</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>1. Inserting an image</h2>
+      <img src="../../assets/img/campus.svg" alt="College main building illustration" width="320" height="200">
+
+      <h2>2. Resizing</h2>
+      <p>
+        <img src="../../assets/img/nature-lake.svg" alt="Lake, small" width="120" height="75">
+        <img src="../../assets/img/nature-lake.svg" alt="Lake, medium" width="200" height="125">
+        <img src="../../assets/img/nature-lake.svg" alt="Lake, large" width="280" height="175">
+      </p>
+
+      <h2>3. Aligning images</h2>
+      <p><img src="../../assets/img/library.svg" alt="Library" width="160" height="100" style="float: left; margin: 0 1rem .5rem 0">
+        <strong>Left aligned (CSS float).</strong> Text wraps around the image on the right. The old <code>align="left"</code> attribute is obsolete in HTML5, so the modern way is the CSS <code>float</code> property. Lorem-free sample text: the central library has 40,000 books, 120 journals and a digital section with e-books and research databases.</p>
+      <p style="clear: both"><img src="../../assets/img/computer-lab.svg" alt="Computer lab" width="160" height="100" style="float: right; margin: 0 0 .5rem 1rem">
+        <strong>Right aligned.</strong> Here the image floats to the right and the paragraph flows on its left. Our computer laboratory has sixty systems with VS Code, Chrome and Firefox installed for web development practicals.</p>
+      <p style="clear: both; text-align: center"><img src="../../assets/img/auditorium.svg" alt="Auditorium" width="200" height="125"><br><strong>Centre aligned</strong> using <code>text-align: center</code> on the parent.</p>
+
+      <h2>4. Image as a hyperlink</h2>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img" title="Open MDN documentation for img">
+        <img src="../../assets/img/laptop.svg" alt="Learn about the img element on MDN" width="160" height="100"></a></p>
+
+      <h2>5. Image gallery</h2>
+      <table class="gallery" role="presentation">
+        <tr>
+          <td><a href="../../assets/img/goa-beach.svg"><img src="../../assets/img/goa-beach.svg" alt="Beach" width="150" height="94"></a><br>Beach</td>
+          <td><a href="../../assets/img/kerala-backwaters.svg"><img src="../../assets/img/kerala-backwaters.svg" alt="Backwaters" width="150" height="94"></a><br>Backwaters</td>
+          <td><a href="../../assets/img/ladakh-mountains.svg"><img src="../../assets/img/ladakh-mountains.svg" alt="Mountains" width="150" height="94"></a><br>Mountains</td>
+        </tr>
+        <tr>
+          <td><a href="../../assets/img/jaipur-fort.svg"><img src="../../assets/img/jaipur-fort.svg" alt="Fort" width="150" height="94"></a><br>Fort</td>
+          <td><a href="../../assets/img/nature-hills.svg"><img src="../../assets/img/nature-hills.svg" alt="Hills" width="150" height="94"></a><br>Hills</td>
+          <td><a href="../../assets/img/sports.svg"><img src="../../assets/img/sports.svg" alt="Sports ground" width="150" height="94"></a><br>Sports</td>
+        </tr>
+      </table>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>Every image has an <code>alt</code> text. Width and height are always given so the page does not jump while loading. The gallery uses a layout table here because this lab precedes CSS; later CSS practicals rebuild galleries with Flexbox/Grid.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

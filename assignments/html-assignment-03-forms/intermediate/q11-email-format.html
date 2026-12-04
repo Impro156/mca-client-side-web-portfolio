@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Intermediate · Q11: Create a form where email input must follow correct format (e.g., abc@mail.com).">
+  <title>Correct email format · HTML Assignment 3 · Intermediate · Q11</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Intermediate Q11</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q10-address-fieldset.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q12-placeholders.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Intermediate · Q11</p>
+      <h1 id="brief-title">Correct email format</h1>
+      <figure class="question">
+        <blockquote><p>Create a form where email input must follow correct format (e.g., abc@mail.com).</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Intermediate question 11</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>type=&quot;email&quot;</code></li><li><code>pattern</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo>
+      <label for="ef">Email</label>
+      <input type="email" id="ef" name="email" required placeholder="abc@mail.com"
+             pattern="[^@\s]+@[^@\s]+\.[A-Za-z]{2,}" title="Format: abc@mail.com">
+      <button type="submit">Submit</button>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p><code>type="email"</code> alone accepts <code>abc@mail</code>. The extra <code>pattern</code> also requires a dot and a domain ending such as <code>.com</code>.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>

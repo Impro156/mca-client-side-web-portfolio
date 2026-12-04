@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 2 · CSS · Practical 7: Demonstrate Flexbox container and item properties: flex-direction, justify-content, align-items, flex-wrap, gap, flex-grow/shrink/basis and ">
+  <title>Flexbox fundamentals · Unit 2 · CSS · Practical 7</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 2 · CSS3</a></li><li aria-current="page">Practical 7</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p06-flow-and-positioning/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p08-flexbox-page-layout/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 2 · CSS · Practical 7</p>
+      <h1 id="brief-title">Flexbox fundamentals</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate Flexbox container and item properties: flex-direction, justify-content, align-items, flex-wrap, gap, flex-grow/shrink/basis and order.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 2 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>display: flex</code></li><li><code>justify-content</code></li><li><code>align-items</code></li><li><code>flex-wrap</code></li><li><code>gap</code></li><li><code>flex: 1</code></li><li><code>order</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h3><code>justify-content: flex-start</code></h3>
+      <div class="row jc-flex-start"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>justify-content: center</code></h3>
+      <div class="row jc-center"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>justify-content: flex-end</code></h3>
+      <div class="row jc-flex-end"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>justify-content: space-between</code></h3>
+      <div class="row jc-space-between"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>justify-content: space-around</code></h3>
+      <div class="row jc-space-around"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>justify-content: space-evenly</code></h3>
+      <div class="row jc-space-evenly"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>align-items: stretch</code></h3>
+      <div class="row tall ai-stretch"><div>1</div><div class="big">2</div><div>3</div></div>
+      <h3><code>align-items: flex-start</code></h3>
+      <div class="row tall ai-flex-start"><div>1</div><div class="big">2</div><div>3</div></div>
+      <h3><code>align-items: center</code></h3>
+      <div class="row tall ai-center"><div>1</div><div class="big">2</div><div>3</div></div>
+      <h3><code>align-items: flex-end</code></h3>
+      <div class="row tall ai-flex-end"><div>1</div><div class="big">2</div><div>3</div></div>
+      <h3><code>flex-direction: column</code></h3>
+      <div class="row col"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>flex-direction: row-reverse</code></h3>
+      <div class="row rev"><div>1</div><div>2</div><div>3</div></div>
+      <h3><code>flex-wrap: wrap</code> + <code>gap</code></h3>
+      <div class="row wrap"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div></div>
+      <h3><code>flex-grow</code> (1 : 2 : 1)</h3>
+      <div class="row grow"><div>flex: 1</div><div>flex: 2</div><div>flex: 1</div></div>
+      <h3><code>order</code></h3>
+      <div class="row"><div style="order: 3">A (order 3)</div><div style="order: 1">B (order 1)</div><div style="order: 2">C (order 2)</div></div>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q15: Write a JavaScript program demonstrating the use of setInterval() and clearInterval().">
+  <title>setInterval() and clearInterval() · JavaScript Basics · Q15</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.clock { font: 600 2.5rem ui-monospace, Consolas, monospace; margin: .25rem 0; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q15</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q14-factorial.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q16-fibonacci-two-pages.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q15</p>
+      <h1 id="brief-title">setInterval() and clearInterval()</h1>
+      <figure class="question">
+        <blockquote><p>Write a JavaScript program demonstrating the use of setInterval() and clearInterval().</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 15</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>setInterval()</code></li><li><code>clearInterval()</code></li><li><code>timer id</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Digital clock</h2>
+      <p class="clock" id="clock" aria-live="off">--:--:--</p>
+      <p><button type="button" id="start">Start clock</button> <button type="button" id="stop">Stop clock</button></p>
+      <h2>Countdown</h2>
+      <p><label for="secs">Seconds</label> <input type="number" id="secs" value="10" min="1" max="600">
+        <button type="button" id="cd-start">Start countdown</button> <button type="button" id="cd-stop">Cancel</button></p>
+      <p id="cd-out" class="output" aria-live="polite"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q15-setinterval-clearinterval.js"></script>
+</body>
+</html>

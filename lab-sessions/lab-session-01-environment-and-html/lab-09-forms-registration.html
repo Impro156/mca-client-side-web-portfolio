@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 9: Create Student Registration Form using all input controls">
+  <title>Forms I · Lab Session 1 · Lab 9</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 9</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-08-multimedia.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-10-forms-online-admission.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 9</p>
+      <h1 id="brief-title">Forms I</h1>
+      <figure class="question">
+        <blockquote><p>Create Student Registration Form using all input controls</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 9</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>text password email tel url search number</code></li><li><code>date time month week datetime-local</code></li><li><code>color range file</code></li><li><code>radio checkbox select datalist textarea</code></li><li><code>hidden submit reset button image</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" enctype="multipart/form-data" data-demo>
+        <h2>Student Registration Form</h2>
+        <fieldset>
+          <legend>Personal information</legend>
+          <p class="row"><label for="s-first">First name</label><input type="text" id="s-first" name="first_name" maxlength="30" autocomplete="given-name"></p>
+          <p class="row"><label for="s-last">Last name</label><input type="text" id="s-last" name="last_name"></p>
+          <p class="row"><label for="s-dob">Date of birth</label><input type="date" id="s-dob" name="dob"></p>
+          <p class="row"><span>Gender</span>
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+            <label><input type="radio" name="gender" value="Other"> Other</label></p>
+          <p class="row"><label for="s-photo">Photograph</label><input type="file" id="s-photo" name="photo" accept="image/*"></p>
+        </fieldset>
+        <fieldset>
+          <legend>Contact</legend>
+          <p class="row"><label for="s-email">Email</label><input type="email" id="s-email" name="email"></p>
+          <p class="row"><label for="s-phone">Mobile</label><input type="tel" id="s-phone" name="mobile"></p>
+          <p class="row"><label for="s-url">Portfolio / GitHub URL</label><input type="url" id="s-url" name="website" placeholder="https://"></p>
+          <p class="row"><label for="s-addr">Address</label><textarea id="s-addr" name="address" rows="3" cols="30"></textarea></p>
+          <p class="row"><label for="s-city">City</label><input type="text" id="s-city" name="city" list="cities">
+            <datalist id="cities"><option value="Pune"></option><option value="Mumbai"></option><option value="Nashik"></option><option value="Kolhapur"></option></datalist></p>
+        </fieldset>
+        <fieldset>
+          <legend>Academic details</legend>
+          <p class="row"><label for="s-course">Course</label>
+            <select id="s-course" name="course"><optgroup label="Postgraduate"><option>MCA</option><option>MBA</option></optgroup><optgroup label="Undergraduate"><option>BCA</option><option>BBA</option></optgroup></select></p>
+          <p class="row"><label for="s-electives">Electives (Ctrl+click)</label>
+            <select id="s-electives" name="electives" multiple size="3"><option>Cloud Computing</option><option>Data Science</option><option>Cyber Security</option><option>Mobile Apps</option></select></p>
+          <p class="row"><label for="s-pct">Graduation %</label><input type="number" id="s-pct" name="graduation_percent" min="0" max="100" step="0.01"></p>
+          <p class="row"><label for="s-year">Passing month</label><input type="month" id="s-year" name="passing_month"></p>
+          <p class="row"><span>Skills</span>
+            <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+            <label><input type="checkbox" name="skills" value="JavaScript"> JavaScript</label>
+            <label><input type="checkbox" name="skills" value="Java"> Java</label></p>
+        </fieldset>
+        <fieldset>
+          <legend>Preferences</legend>
+          <p class="row"><label for="s-batch">Preferred lab week</label><input type="week" id="s-batch" name="lab_week"></p>
+          <p class="row"><label for="s-slot">Counselling slot</label><input type="datetime-local" id="s-slot" name="counselling_slot"></p>
+          <p class="row"><label for="s-time">Preferred lecture time</label><input type="time" id="s-time" name="lecture_time"></p>
+          <p class="row"><label for="s-colour">Favourite colour</label><input type="color" id="s-colour" name="colour" value="#3a4fb8"></p>
+          <p class="row"><label for="s-conf">Confidence in HTML (0&ndash;10)</label><input type="range" id="s-conf" name="confidence" min="0" max="10"></p>
+          <p class="row"><label for="s-search">Search a club</label><input type="search" id="s-search" name="club_search" autocomplete="off"></p>
+          <p class="row"><label for="s-pass">Create password</label><input type="password" id="s-pass" name="password" autocomplete="new-password"></p>
+        </fieldset>
+        <input type="hidden" name="form_id" value="REG-2026">
+        <p>
+          <input type="submit" value="Register">
+          <input type="reset" value="Reset">
+          <input type="button" value="Plain button (does nothing)">
+          <button type="submit">&lt;button&gt; Submit</button>
+          <input type="image" src="../../assets/img/favicon.svg" alt="Submit using an image button" width="32" height="32">
+        </p>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>This form uses every common <code>&lt;input&gt;</code> type plus <code>&lt;select&gt;</code> (with <code>&lt;optgroup&gt;</code> and <code>multiple</code>), <code>&lt;datalist&gt;</code> and <code>&lt;textarea&gt;</code>. Submit it to see the name/value pairs.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../assets/js/exercise.js"></script>
+</body>
+</html>

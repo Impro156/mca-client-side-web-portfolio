@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 1 · Practical 1: Summarise the Unit 1 theory: Internet and WWW, client–server architecture, HTTP and HTTPS, the browser rendering process and basic web secur">
+  <title>Web fundamentals notes · Unit 1 · Practical 1</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 1 · HTML5</a></li><li aria-current="page">Web fundamentals notes</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../../index.html">All exercises</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 1 · Practical 1</p>
+      <h1 id="brief-title">Web fundamentals notes</h1>
+      <figure class="question">
+        <blockquote><p>Summarise the Unit 1 theory: Internet and WWW, client–server architecture, HTTP and HTTPS, the browser rendering process and basic web security concepts.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based (Unit 1 theory and practical list)</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>client–server</code></li><li><code>HTTP methods &amp; status codes</code></li><li><code>HTTPS / TLS</code></li><li><code>DOM &amp; CSSOM</code></li><li><code>XSS / CSRF / CSP</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <section>
+        <h2>1. Internet vs World Wide Web</h2>
+        <dl>
+          <dt>Internet</dt><dd>A global network of networks that moves data using TCP/IP.</dd>
+          <dt>World Wide Web</dt><dd>A service that runs on the Internet: documents (HTML) linked by URLs and delivered over HTTP. Proposed by Tim Berners-Lee in 1989.</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>2. Client&ndash;server architecture</h2>
+        <figure>
+          <svg viewBox="0 0 560 150" width="560" height="150" role="img" aria-labelledby="cs-t">
+            <title id="cs-t">Browser sends an HTTP request to a web server, which returns an HTTP response</title>
+            <rect x="10" y="40" width="150" height="70" rx="8" fill="#dfe4fa" stroke="#3a4fb8"/>
+            <text x="85" y="72" text-anchor="middle" font-size="14" font-weight="700">Client</text>
+            <text x="85" y="92" text-anchor="middle" font-size="12">(web browser)</text>
+            <rect x="400" y="40" width="150" height="70" rx="8" fill="#c7e7d6" stroke="#0b6e4f"/>
+            <text x="475" y="72" text-anchor="middle" font-size="14" font-weight="700">Server</text>
+            <text x="475" y="92" text-anchor="middle" font-size="12">(Apache, Nginx, Node)</text>
+            <line x1="165" y1="60" x2="392" y2="60" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+            <line x1="395" y1="95" x2="168" y2="95" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+            <text x="280" y="52" text-anchor="middle" font-size="12">HTTP request: GET /index.html</text>
+            <text x="280" y="115" text-anchor="middle" font-size="12">HTTP response: 200 OK + HTML</text>
+            <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#333"/></marker></defs>
+          </svg>
+          <figcaption>The client asks; the server answers. Client-side code (HTML, CSS, JS) runs in the browser.</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>3. HTTP and HTTPS</h2>
+        <div class="table-scroll" role="region" aria-label="HTTP methods" tabindex="0">
+        <table>
+          <caption>Common HTTP methods and status codes</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col">Use</th><th scope="col">Status</th><th scope="col">Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>GET</td><td>Fetch a resource</td><td>200</td><td>OK</td></tr>
+            <tr><td>POST</td><td>Send form data</td><td>301</td><td>Moved permanently</td></tr>
+            <tr><td>PUT</td><td>Replace a resource</td><td>404</td><td>Not found</td></tr>
+            <tr><td>DELETE</td><td>Remove a resource</td><td>500</td><td>Server error</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p><strong>HTTPS</strong> = HTTP over TLS. It encrypts traffic (confidentiality), proves the server&rsquo;s identity with a certificate (authentication) and detects tampering (integrity). Default ports: HTTP 80, HTTPS 443.</p>
+      </section>
+      <section>
+        <h2>4. Browser rendering process</h2>
+        <ol>
+          <li>Parse HTML &rarr; build the <strong>DOM</strong> tree.</li>
+          <li>Parse CSS &rarr; build the <strong>CSSOM</strong>.</li>
+          <li>Combine DOM + CSSOM &rarr; <strong>render tree</strong> (only visible nodes).</li>
+          <li><strong>Layout</strong> (reflow): compute size and position of every box.</li>
+          <li><strong>Paint</strong> and <strong>composite</strong>: draw pixels to the screen.</li>
+        </ol>
+        <p>JavaScript can change the DOM at any time, which may trigger layout and paint again.</p>
+      </section>
+      <section>
+        <h2>5. Basic web security concepts</h2>
+        <ul>
+          <li><strong>Same-origin policy</strong> &mdash; a page can only read data from the same scheme + host + port.</li>
+          <li><strong>XSS</strong> (cross-site scripting) &mdash; injected script runs in other users&rsquo; browsers. Prevent with output escaping (<code>textContent</code> instead of <code>innerHTML</code> for user input) and a Content Security Policy.</li>
+          <li><strong>CSRF</strong> &mdash; a forged request uses a logged-in user&rsquo;s cookies. Prevent with anti-CSRF tokens and <code>SameSite</code> cookies.</li>
+          <li><strong>Clickjacking</strong> &mdash; a site is framed invisibly. Prevent with <code>X-Frame-Options</code> / <code>frame-ancestors</code>.</li>
+          <li>Client-side validation improves usability but <strong>never replaces server-side validation</strong>.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

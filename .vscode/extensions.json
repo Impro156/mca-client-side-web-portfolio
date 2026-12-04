@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "ritwickdey.LiveServer",
+    "esbenp.prettier-vscode",
+    "formulahendry.auto-rename-tag",
+    "formulahendry.auto-close-tag",
+    "ecmel.vscode-html-css",
+    "george-alisson.html-preview-vscode",
+    "techer.open-in-browser",
+    "HTMLHint.vscode-htmlhint"
+  ]
+}

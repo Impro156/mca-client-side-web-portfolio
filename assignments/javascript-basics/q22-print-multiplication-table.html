@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q22: Create an HTML page with a text box, a Print Table button, and a text area. On clicking the button, display the multiplication table of the ">
+  <title>Print multiplication table in a text area · JavaScript Basics · Q22</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q22</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q21-replace-m-with-a.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q22</p>
+      <h1 id="brief-title">Print multiplication table in a text area</h1>
+      <figure class="question">
+        <blockquote><p>Create an HTML page with a text box, a Print Table button, and a text area. On clicking the button, display the multiplication table of the entered number. If the input is not a valid number, change the background colour to red and display an alert message.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 22</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>textarea</code></li><li><code>validation</code></li><li><code>style.backgroundColor</code></li><li><code>alert()</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <p><label for="pt-num">Number</label> <input type="text" id="pt-num" inputmode="numeric">
+        <button type="button" id="pt-btn">Print Table</button></p>
+      <textarea id="pt-area" rows="11" cols="24" readonly aria-label="Multiplication table"></textarea>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q22-print-multiplication-table.js"></script>
+</body>
+</html>

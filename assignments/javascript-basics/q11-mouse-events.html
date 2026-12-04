@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q11: Write a JavaScript program demonstrating mouseup, onclick, dblclick, and mouseover events.">
+  <title>Mouse events · JavaScript Basics · Q11</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.ev-box { padding: 2rem 1rem; text-align: center; border: 2px dashed #888; border-radius: 8px; user-select: none; transition: background .2s; } #ev-log { padding-left: 2.5rem; max-height: 14rem; overflow: auto; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q11</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q10-functions-parameter-passing.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q12-date-time-message-box.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q11</p>
+      <h1 id="brief-title">Mouse events</h1>
+      <figure class="question">
+        <blockquote><p>Write a JavaScript program demonstrating mouseup, onclick, dblclick, and mouseover events.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 11</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>onclick</code></li><li><code>mouseup</code></li><li><code>dblclick</code></li><li><code>mouseover</code></li><li><code>addEventListener</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div id="ev-box" class="ev-box" tabindex="0" onclick="logEvent('click (onclick attribute)')">
+        Hover, click, double-click or release the mouse button over this box
+      </div>
+      <p><button type="button" id="ev-clear">Clear log</button></p>
+      <ol id="ev-log" class="output" aria-live="polite"></ol>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q11-mouse-events.js"></script>
+</body>
+</html>

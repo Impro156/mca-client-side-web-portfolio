@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 8: Embed audio, video and YouTube videos in a webpage">
+  <title>Multimedia · Lab Session 1 · Lab 8</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 8</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-07-tables.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-09-forms-registration.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 8</p>
+      <h1 id="brief-title">Multimedia</h1>
+      <figure class="question">
+        <blockquote><p>Embed audio, video and YouTube videos in a webpage</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 8</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;audio controls&gt;</code></li><li><code>&lt;video controls&gt;</code></li><li><code>&lt;source&gt;</code></li><li><code>&lt;track&gt;</code></li><li><code>YouTube &lt;iframe&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>1. Audio</h2>
+      <audio controls preload="metadata">
+        <source src="../../assets/media/campus-chime.mp3" type="audio/mpeg">
+        Your browser does not support the audio element. <a href="../../assets/media/campus-chime.mp3">Download the audio</a>.
+      </audio>
+      <p><small>Attributes tried: <code>controls</code>, <code>loop</code>, <code>muted</code>, <code>autoplay</code> (autoplay with sound is blocked by most browsers).</small></p>
+
+      <h2>2. Video</h2>
+      <video controls width="480" height="270" preload="metadata" poster="../../assets/img/nature-hills.svg">
+        <source src="../../assets/media/cellular-pattern.mp4" type="video/mp4">
+        <track kind="captions" src="../../assets/media/cellular-pattern.vtt" srclang="en" label="English" default>
+        Your browser does not support the video element.
+      </video>
+
+      <h2>3. YouTube video</h2>
+      <iframe width="480" height="270" src="https://www.youtube-nocookie.com/embed/UB1O30fR-EE"
+              title="YouTube video: HTML crash course" loading="lazy"
+              allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <p><small>To embed any YouTube video: <em>Share &rarr; Embed</em> and copy the <code>&lt;iframe&gt;</code>. The <code>youtube-nocookie.com</code> domain avoids tracking cookies until the video is played.</small></p>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The audio and video files were generated for this portfolio (a synthesised chime and a cellular-automaton animation), so there are no copyright issues. The YouTube embed needs an internet connection.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 1 · Practical 2: Use the browser developer tools to inspect and edit HTML/CSS, read console messages, examine network requests and test responsive layouts.">
+  <title>Browser developer tools · Unit 1 · Practical 2</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 1 · HTML5</a></li><li aria-current="page">Browser developer tools</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../../index.html">All exercises</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 1 · Practical 2</p>
+      <h1 id="brief-title">Browser developer tools</h1>
+      <figure class="question">
+        <blockquote><p>Use the browser developer tools to inspect and edit HTML/CSS, read console messages, examine network requests and test responsive layouts.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based (Unit 1 theory and practical list)</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>Elements panel</code></li><li><code>Console</code></li><li><code>Network</code></li><li><code>Device mode</code></li><li><code>Lighthouse</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <ol class="steps">
+        <li><strong>Open DevTools</strong>: <kbd>F12</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (right-click &rarr; <em>Inspect</em>).</li>
+        <li><strong>Elements</strong>: select the box below, change its text, toggle the <code>.highlight</code> class and edit its CSS in the Styles pane.</li>
+        <li><strong>Console</strong>: click the button below, then read the messages it logs. Try typing <code>document.title</code>.</li>
+        <li><strong>Network</strong>: reload with the panel open and find <code>exercise.css</code>; check its status code (200) and size.</li>
+        <li><strong>Device mode</strong>: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd> and choose a phone to test responsiveness.</li>
+        <li><strong>Lighthouse</strong>: run an Accessibility + SEO report on any page of this portfolio.</li>
+      </ol>
+      <div id="inspect-me" class="target">Inspect me &mdash; I am <code>div#inspect-me.target</code></div>
+      <p><button type="button" id="log-btn">Log messages to the console</button></p>
+      <p id="log-hint" class="output" aria-live="polite"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="devtools.js"></script>
+</body>
+</html>

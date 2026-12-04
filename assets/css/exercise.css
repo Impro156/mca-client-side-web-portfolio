@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Exercise frame — shared by every practical / assignment page.
+   It styles only the surrounding "lab sheet" (breadcrumb, question, notes).
+   The solution itself lives in .demo and keeps near-default browser styling
+   so that each exercise shows what its own HTML/CSS/JS actually does.
+   ========================================================================== */
+
+:root {
+  --paper: #f6f4ef;
+  --card: #fffdf8;
+  --ink: #1d1c1a;
+  --muted: #5d5950;
+  --rule: #d8d2c4;
+  --accent: #0b6e4f;
+  --accent-ink: #ffffff;
+  --mark: #fff1c7;
+  --mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.6 var(--sans);
+}
+
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute; left: 1rem; top: -3rem;
+  background: var(--ink); color: #fff; padding: .5rem .75rem; z-index: 10;
+}
+.skip-link:focus { top: .5rem; }
+
+/* ---------- top bar ---------- */
+.ex-bar {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem;
+  align-items: center; justify-content: space-between;
+  padding: .75rem clamp(1rem, 4vw, 2.5rem);
+  border-bottom: 1px solid var(--rule);
+  background: var(--card);
+  font-size: .875rem;
+}
+.crumbs ol { display: flex; flex-wrap: wrap; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+.crumbs li + li::before { content: "/"; color: var(--rule); margin-right: .25rem; }
+.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a:hover { color: var(--accent); text-decoration: underline; }
+.crumbs [aria-current] { font-weight: 600; }
+.pager { display: flex; gap: .75rem; font-family: var(--mono); font-size: .8125rem; }
+.pager a { text-decoration: none; padding: .125rem .375rem; border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); background: var(--paper); }
+.pager a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---------- main column ---------- */
+.ex-main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2.5rem) 3rem;
+}
+
+.brief .tag {
+  margin: 0 0 .25rem;
+  font: 600 .75rem/1.4 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.brief h1 { margin: 0 0 1rem; font-size: clamp(1.4rem, 3.2vw, 2rem); line-height: 1.2; letter-spacing: -.01em; }
+
+.question { margin: 0 0 1rem; padding: 0; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 6px 6px 0; }
+.question blockquote { margin: 0; padding: .875rem 1rem .25rem; font-size: 1.0625rem; }
+.question blockquote p { margin: 0; }
+.question figcaption { padding: 0 1rem .75rem; color: var(--muted); font-size: .8125rem; }
+
+.concepts { display: flex; flex-wrap: wrap; gap: .375rem; margin: 0 0 1.5rem; padding: 0; list-style: none; }
+.concepts code { display: inline-block; padding: .125rem .5rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--card); font: .8125rem var(--mono); }
+
+/* ---------- the solution output ---------- */
+.demo {
+  background: #fff;
+  color: #111;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  overflow-wrap: anywhere;
+  box-shadow: 0 1px 0 rgba(0,0,0,.03);
+}
+.demo:focus { outline: none; }
+.demo img, .demo video, .demo canvas, .demo svg, .demo iframe { max-width: 100%; }
+.demo img, .demo video { height: auto; }
+.demo table { border-collapse: collapse; overflow-wrap: normal; }
+.table-scroll > table { min-width: min-content; }
+.demo :is(th, td) { border: 1px solid #9a948a; padding: .375rem .625rem; text-align: left; vertical-align: top; }
+.demo caption { font-weight: 700; padding: .375rem 0; text-align: left; }
+.demo label { cursor: pointer; }
+.demo :is(input, select, textarea, button) { font: inherit; }
+.demo :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]), select, textarea) {
+  padding: .3rem .45rem; border: 1px solid #8a857c; border-radius: 4px; max-width: 100%;
+}
+.demo button, .demo input[type=submit], .demo input[type=reset], .demo input[type=button] {
+  padding: .35rem .9rem; border: 1px solid #555; border-radius: 4px; background: #f1efe9; cursor: pointer;
+}
+.demo button:hover, .demo input[type=submit]:hover { background: #e6e2d8; }
+.demo :is(button, input):disabled { cursor: not-allowed; opacity: .55; }
+.demo .row { margin: 0 0 .75rem; }
+.demo .row > label:first-child { display: inline-block; min-width: 9rem; }
+
+/* Wide tables scroll inside their own box on small screens instead of breaking the layout */
+.table-scroll { overflow-x: auto; max-width: 100%; margin: 0 0 1.25rem; }
+.table-scroll:focus-visible { outline: 3px solid #f2a900; }
+
+/* Submission log printed by assets/js/exercise.js */
+.submit-log {
+  margin-top: 1rem; padding: .75rem 1rem;
+  background: #f0f7f3; border: 1px dashed var(--accent); border-radius: 6px;
+  font: .875rem/1.5 var(--mono);
+}
+.submit-log h3 { margin: 0 0 .25rem; font: 600 .8125rem var(--sans); color: var(--accent); }
+.submit-log dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: .125rem 1rem; }
+.submit-log dt { font-weight: 600; }
+.submit-log dd { margin: 0; }
+
+/* Generic output panels for JavaScript exercises */
+.output {
+  margin-top: 1rem; padding: .75rem 1rem; min-height: 2.5rem;
+  border: 1px solid #c9d8cf; background: #f5faf7; border-radius: 6px;
+  font-family: var(--mono); font-size: .9rem; white-space: pre-wrap;
+}
+.output:empty::before { content: "Output will appear here."; color: #6b6b6b; font-family: var(--sans); }
+.msg-error { color: #b42318; font-size: .875rem; }
+.msg-ok { color: #0b6e4f; font-size: .875rem; }
+.number-grid { display: flex; flex-wrap: wrap; gap: .375rem; padding: 0; list-style: none; font-family: var(--mono); }
+.number-grid li { min-width: 2.5rem; text-align: center; padding: .25rem; border: 1px solid #d5d0c5; border-radius: 4px; background: #fbfaf7; }
+
+/* ---------- notes ---------- */
+.notes { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: #33312c; }
+.notes h2 { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; font-family: var(--mono); color: var(--muted); }
+.notes code, .brief code { font-family: var(--mono); font-size: .9em; background: var(--mark); padding: 0 .2em; border-radius: 3px; }
+
+.ex-foot { border-top: 1px solid var(--rule); padding: 1rem clamp(1rem, 4vw, 2.5rem); color: var(--muted); font-size: .8125rem; text-align: center; }
+kbd { font-family: var(--mono); font-size: .8em; border: 1px solid var(--rule); border-bottom-width: 2px; border-radius: 3px; padding: 0 .3em; background: var(--card); }
+
+@media (max-width: 560px) {
+  .demo .row > label:first-child { display: block; min-width: 0; }
+  .ex-bar { flex-direction: column; align-items: flex-start; }
+}
+
+@media print {
+  .ex-bar, .ex-foot, .skip-link { display: none; }
+  body { background: #fff; }
+  .demo { border: 0; padding: 0; }
+}

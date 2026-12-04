@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JavaScript Basics · Q17: Create a dropdown list containing numbers. When the user clicks the → button, append the selected number to a text box. Allow a maximum of 1">
+  <title>Append numbers from a dropdown (max 10) · JavaScript Basics · Q17</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Assignments</a></li><li><a href="index.html">JavaScript Basics</a></li><li aria-current="page">Q17</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q16-fibonacci-two-pages.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="q18-maximum-of-two-numbers.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">JavaScript Basics · Q17</p>
+      <h1 id="brief-title">Append numbers from a dropdown (max 10)</h1>
+      <figure class="question">
+        <blockquote><p>Create a dropdown list containing numbers. When the user clicks the → button, append the selected number to a text box. Allow a maximum of 10 numbers.</p></blockquote>
+        <figcaption>Question &middot; Lab assignments on JavaScript Basics, question 17</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;select&gt;</code></li><li><code>array length</code></li><li><code>disabled state</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <label for="dd">Number</label>
+      <select id="dd"></select>
+      <button type="button" id="dd-add" aria-label="Append selected number">&rarr;</button>
+      <input type="text" id="dd-box" readonly size="36" aria-label="Selected numbers">
+      <button type="button" id="dd-clear">Clear</button>
+      <p id="dd-msg" aria-live="polite"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="js/q17-dropdown-append.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Advanced · Q4: Build a survey form with a mix of text, radio, checkbox, dropdown, and textarea inputs.">
+  <title>Survey form with mixed inputs · HTML Assignment 3 · Advanced · Q4</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Advanced Q4</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q03-multi-step-form.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q05-job-application-pdf-doc.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Advanced · Q4</p>
+      <h1 id="brief-title">Survey form with mixed inputs</h1>
+      <figure class="question">
+        <blockquote><p>Build a survey form with a mix of text, radio, checkbox, dropdown, and textarea inputs.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Advanced question 4</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>text</code></li><li><code>radio</code></li><li><code>checkbox</code></li><li><code>select</code></li><li><code>textarea</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo>
+      <h2>Campus Facilities Survey</h2>
+      <p class="row"><label for="sv-name">Your name</label><input type="text" id="sv-name" name="name"></p>
+      <fieldset><legend>How often do you use the library?</legend>
+        <label><input type="radio" name="frequency" value="Daily" required> Daily</label>
+        <label><input type="radio" name="frequency" value="Weekly"> Weekly</label>
+        <label><input type="radio" name="frequency" value="Rarely"> Rarely</label>
+      </fieldset>
+      <fieldset><legend>Which facilities do you use?</legend>
+        <label><input type="checkbox" name="facilities" value="Library"> Library</label>
+        <label><input type="checkbox" name="facilities" value="Computer Lab"> Computer Lab</label>
+        <label><input type="checkbox" name="facilities" value="Canteen"> Canteen</label>
+        <label><input type="checkbox" name="facilities" value="Gym"> Gym</label>
+      </fieldset>
+      <p class="row"><label for="sv-year">Year of study</label>
+        <select id="sv-year" name="year" required><option value="">-- Select --</option><option>MCA I</option><option>MCA II</option></select></p>
+      <p class="row"><label for="sv-sugg">Suggestions</label><br>
+        <textarea id="sv-sugg" name="suggestions" rows="4" cols="40"></textarea></p>
+      <button type="submit">Submit Survey</button>
+      </form>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>

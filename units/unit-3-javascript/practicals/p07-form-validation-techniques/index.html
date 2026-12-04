@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 7: Compare client-side form validation techniques: HTML5 constraint validation, the Constraint Validation API (checkValidity, setCustomValidity">
+  <title>Client-side form validation techniques · Unit 3 · JavaScript · Practical 7</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.fv-field { display: flex; flex-direction: column; gap: .2rem; margin-bottom: .9rem; max-width: 26rem; } .fv-field input[aria-invalid=true] { border-color: #b42318 !important; background: #fff6f5; } .fv-field input[aria-invalid=false] { border-color: #0b6e4f !important; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 7</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p06-event-handling/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p08-todo-list-app/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 7</p>
+      <h1 id="brief-title">Client-side form validation techniques</h1>
+      <figure class="question">
+        <blockquote><p>Compare client-side form validation techniques: HTML5 constraint validation, the Constraint Validation API (checkValidity, setCustomValidity) and custom JavaScript validation with live, accessible error messages.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>Constraint Validation API</code></li><li><code>validity.valueMissing</code></li><li><code>setCustomValidity</code></li><li><code>regex</code></li><li><code>aria-invalid</code></li><li><code>live feedback</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form id="fv" novalidate>
+        <h2>Create your account</h2>
+        <div class="fv-field">
+          <label for="fv-user">Username</label>
+          <input id="fv-user" name="username" required minlength="4" maxlength="15" pattern="[a-z0-9_]+" aria-describedby="fv-user-err">
+          <span class="msg-error" id="fv-user-err"></span>
+        </div>
+        <div class="fv-field">
+          <label for="fv-email">Email</label>
+          <input id="fv-email" name="email" type="email" required aria-describedby="fv-email-err">
+          <span class="msg-error" id="fv-email-err"></span>
+        </div>
+        <div class="fv-field">
+          <label for="fv-pass">Password</label>
+          <input id="fv-pass" name="password" type="password" required minlength="8" aria-describedby="fv-pass-err fv-meter-label">
+          <meter id="fv-meter" min="0" max="4" low="2" high="3" optimum="4" value="0"></meter> <span id="fv-meter-label">Strength: &ndash;</span>
+          <span class="msg-error" id="fv-pass-err"></span>
+        </div>
+        <div class="fv-field">
+          <label for="fv-age">Age</label>
+          <input id="fv-age" name="age" type="number" required min="18" max="99" aria-describedby="fv-age-err">
+          <span class="msg-error" id="fv-age-err"></span>
+        </div>
+        <button type="submit">Create account</button>
+      </form>
+      <p id="fv-result" role="status"></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

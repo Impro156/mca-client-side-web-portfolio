@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unit 3 · JavaScript · Practical 6: Demonstrate event handling: addEventListener, the event object, keyboard events, input/change events, event bubbling and delegation, prevent">
+  <title>Event handling · Unit 3 · JavaScript · Practical 6</title>
+  <link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/css/exercise.css">
+  <style>
+.layer { border: 2px dashed #888; padding: .75rem; margin: .25rem; } #outer { background: #f4f1e8; } #middle { background: #e9f6ef; } .deleg li { cursor: pointer; } .deleg li:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../../index.html">Portfolio</a></li><li><a href="../../index.html">Unit 3 · JavaScript</a></li><li aria-current="page">Practical 6</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../p05-dynamic-content/index.html" rel="prev">&larr; Previous</a> <a href="../../index.html">All exercises</a> <a href="../p07-form-validation-techniques/index.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Unit 3 · JavaScript · Practical 6</p>
+      <h1 id="brief-title">Event handling</h1>
+      <figure class="question">
+        <blockquote><p>Demonstrate event handling: addEventListener, the event object, keyboard events, input/change events, event bubbling and delegation, preventDefault and removing listeners.</p></blockquote>
+        <figcaption>Practice brief &middot; Syllabus-based practice (Unit 3 practical list) — not a teacher-issued question</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>addEventListener</code></li><li><code>event object</code></li><li><code>keydown</code></li><li><code>input / change</code></li><li><code>bubbling &amp; delegation</code></li><li><code>preventDefault</code></li><li><code>removeEventListener</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <h2>Keyboard</h2>
+      <p><label for="kb">Type here</label> <input id="kb" type="text" placeholder="press any key"></p>
+      <p id="kb-out" class="output" aria-live="polite"></p>
+      <h2>Live input</h2>
+      <p><label for="live">Your name</label> <input id="live" type="text"> &rarr; <strong id="live-out">Hello, stranger!</strong></p>
+      <p><label for="size">Font size</label> <input id="size" type="range" min="12" max="40" value="18"> <span id="size-out" style="font-size: 18px">Aa</span></p>
+      <h2>Bubbling and delegation</h2>
+      <div id="outer" class="layer">outer div
+        <div id="middle" class="layer">middle div
+          <button type="button" id="inner">inner button</button>
+        </div>
+      </div>
+      <ul id="todo-del" class="deleg"><li>Click a fruit: Apple</li><li>Banana</li><li>Cherry</li></ul>
+      <pre id="bub-out" class="output" aria-live="polite"></pre>
+      <h2>preventDefault and removeEventListener</h2>
+      <p><a id="stop-link" href="https://example.com/">This link is blocked by preventDefault()</a></p>
+      <p><button type="button" id="once">Click me (works 3 times)</button> <span id="once-out"></span></p>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

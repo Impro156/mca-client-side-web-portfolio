@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Basic · Q12: Add a &lt;nav&gt; with links that display horizontally.">
+  <title>Horizontal navigation · HTML Assignment 4 · Basic · Q12</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.hnav ul { display: flex; flex-wrap: wrap; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+.hnav a { display: block; padding: .5rem 1rem; background: #1d1c1a; color: #fff; text-decoration: none; border-radius: 4px; }
+.hnav a:hover, .hnav a:focus { background: #0b6e4f; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Basic Q12</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q11-header-main-footer-layout.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q13-article-publication-date.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Basic · Q12</p>
+      <h1 id="brief-title">Horizontal navigation</h1>
+      <figure class="question">
+        <blockquote><p>Add a &lt;nav&gt; with links that display horizontally.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Basic question 12</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;nav&gt;</code></li><li><code>display: flex</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <nav class="hnav" aria-label="Main">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

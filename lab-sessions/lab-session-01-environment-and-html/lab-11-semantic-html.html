@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 1 · Lab 11: Create a webpage using header, nav, section, article, aside and footer">
+  <title>Semantic HTML · Lab Session 1 · Lab 11</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.demo > header, .demo > footer { background: #f1efe9; padding: .5rem 1rem; } .demo > aside { border-left: 4px solid #0b6e4f; padding-left: 1rem; } .demo article { border-bottom: 1px dashed #bbb; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 1</a></li><li aria-current="page">Lab 11</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="lab-10-forms-online-admission.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="lab-12-html5-elements.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 1 · Lab 11</p>
+      <h1 id="brief-title">Semantic HTML</h1>
+      <figure class="question">
+        <blockquote><p>Create a webpage using header, nav, section, article, aside and footer</p></blockquote>
+        <figcaption>Question &middot; Lab Session 1 — Lab Setup &amp; Environment Configuration, Lab 11</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;header&gt;</code></li><li><code>&lt;nav&gt;</code></li><li><code>&lt;section&gt;</code></li><li><code>&lt;article&gt;</code></li><li><code>&lt;aside&gt;</code></li><li><code>&lt;footer&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <header>
+        <h2>Code Corner &mdash; Student Tech Blog</h2>
+        <nav aria-label="Main">
+          <a href="#latest">Latest</a> | <a href="#tutorials">Tutorials</a> | <a href="#about-blog">About</a>
+        </nav>
+      </header>
+      <section id="latest">
+        <h2>Latest posts</h2>
+        <article>
+          <h3>From div soup to semantic HTML</h3>
+          <p>Posted on <time datetime="2026-11-12">12 November 2026</time></p>
+          <p>Using semantic tags makes the structure of a page clear to browsers, search engines and assistive technologies.</p>
+        </article>
+        <article>
+          <h3>Five forms mistakes beginners make</h3>
+          <p>Posted on <time datetime="2026-11-05">5 November 2026</time></p>
+          <p>Missing labels, no <code>name</code> attribute and placeholders used as labels top the list.</p>
+        </article>
+      </section>
+      <section id="tutorials">
+        <h2>Tutorials</h2>
+        <p>Step-by-step guides on HTML tables, forms and multimedia.</p>
+      </section>
+      <aside id="about-blog">
+        <h2>About this blog</h2>
+        <p>Written by MCA students of BVDU IMED, Pune.</p>
+      </aside>
+      <footer>
+        <p>&copy; 2026 Code Corner &middot; Built with semantic HTML5</p>
+      </footer>
+    </div>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

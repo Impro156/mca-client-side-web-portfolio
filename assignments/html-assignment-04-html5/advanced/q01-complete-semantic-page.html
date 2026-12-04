@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 4 · Advanced · Q1: Build a complete semantic webpage layout using &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt; with actual demo content.">
+  <title>Complete semantic webpage · HTML Assignment 4 · Advanced · Q1</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+  <style>
+.site > header, .site > footer { background: #1d1c1a; color: #f6f4ef; padding: .75rem 1rem; }
+.site > header a, .site > footer a { color: #9be3c4; }
+.site nav ul { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin: .5rem 0 0; padding: 0; }
+.site .cols { display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 0; }
+.site .cols > main { flex: 3 1 22rem; }
+.site .cols > aside { flex: 1 1 12rem; background: #f3f1ea; padding: .75rem 1rem; border-radius: 6px; }
+.site article { border-bottom: 1px solid #ddd; padding-bottom: .75rem; margin-bottom: .75rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 4</a></li><li aria-current="page">Advanced Q1</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="../intermediate/q20-layout-with-svg.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q02-three-article-blog.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <div class="ex-main">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 4 · Advanced · Q1</p>
+      <h1 id="brief-title">Complete semantic webpage</h1>
+      <figure class="question">
+        <blockquote><p>Build a complete semantic webpage layout using &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt; with actual demo content.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 4 (HTML5), Advanced question 1</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>&lt;header&gt;</code></li><li><code>&lt;nav&gt;</code></li><li><code>&lt;main&gt;</code></li><li><code>&lt;article&gt;</code></li><li><code>&lt;aside&gt;</code></li><li><code>&lt;footer&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="site">
+        <header>
+          <h2>TrailBlazers Trekking Club</h2>
+          <nav aria-label="Main"><ul><li><a href="#treks">Treks</a></li><li><a href="#join">Join</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+        </header>
+        <div class="cols">
+          <main>
+            <article id="treks">
+              <h3>Weekend trek to Sinhagad Fort</h3>
+              <p><time datetime="2026-12-06">6 December 2026</time> &middot; Difficulty: Easy</p>
+              <figure><img src="../../../assets/img/ladakh-mountains.svg" alt="Mountain range" width="400" height="250"><figcaption>Sample scenery</figcaption></figure>
+              <p>A 3-hour climb with a sunrise view. Bring water, a cap and good shoes.</p>
+            </article>
+            <article id="join">
+              <h3>How to join</h3>
+              <p>Membership is free for students. Fill the form at the club desk in the main building.</p>
+            </article>
+          </main>
+          <aside id="faq">
+            <h3>Quick facts</h3>
+            <ul><li>Founded 2019</li><li>120 members</li><li>2 treks a month</li></ul>
+          </aside>
+        </div>
+        <footer><p>&copy; 2026 TrailBlazers &middot; <a href="mailto:club@example.com">club@example.com</a></p></footer>
+      </div>
+    </div>
+  </div>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

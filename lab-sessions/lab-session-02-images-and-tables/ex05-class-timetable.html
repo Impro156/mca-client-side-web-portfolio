@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lab Session 2 · Exercise 5: Create Class Time Table.">
+  <title>Class timetable · Lab Session 2 · Exercise 5</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/exercise.css">
+  <style>
+.tt td, .tt th { text-align: center; vertical-align: middle; font-size: .9rem; } .tt .brk-cell { background: #f4f1e8; font-weight: 700; line-height: 1.1; } .tt thead th { background: #1d1c1a; color: #fff; } .tt tbody th { background: #f1efe9; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Portfolio</a></li><li><a href="../index.html">Lab Sessions</a></li><li><a href="index.html">Lab Session 2</a></li><li aria-current="page">Exercise 5</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="ex04-layout-grid-spans.html" rel="prev">&larr; Previous</a> <a href="index.html">All exercises</a> <a href="ex06-students-grouped-by-department.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">Lab Session 2 · Exercise 5</p>
+      <h1 id="brief-title">Class timetable</h1>
+      <figure class="question">
+        <blockquote><p>Create Class Time Table.</p></blockquote>
+        <figcaption>Question &middot; Lab Session 2 — Handling Images &amp; Tables</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>rowspan (breaks)</code></li><li><code>colspan (practicals)</code></li><li><code>&lt;colgroup&gt;</code></li><li><code>&lt;thead&gt; / &lt;tbody&gt;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <div class="table-scroll" role="region" aria-label="Class timetable" tabindex="0">
+      <table class="tt">
+        <caption>Class Time Table &mdash; MCA Semester I, Division A (2026&ndash;27)</caption>
+        <colgroup><col class="day"><col span="2"><col class="brk"><col span="2"><col class="brk"><col span="2"></colgroup>
+        <thead>
+          <tr><th scope="col">Day / Time</th><th scope="col">09:00&ndash;10:00</th><th scope="col">10:00&ndash;11:00</th><th scope="col">11:00&ndash;11:15</th><th scope="col">11:15&ndash;12:15</th><th scope="col">12:15&ndash;01:15</th><th scope="col">01:15&ndash;02:00</th><th scope="col">02:00&ndash;03:00</th><th scope="col">03:00&ndash;04:00</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>OOP using Java (101)</td><td>Applied DBMS (102)</td><td rowspan="6" class="brk-cell">S<br>H<br>O<br>R<br>T<br><br>B<br>R<br>E<br>A<br>K</td><td>COA (103)</td><td>Client-Side Web Dev (105)</td><td rowspan="6" class="brk-cell">L<br>U<br>N<br>C<br>H<br><br>B<br>R<br>E<br>A<br>K</td><td colspan="2">Lab: Client-Side Web Development (105)</td></tr>
+          <tr><th scope="row">Tuesday</th><td>Python (106)</td><td>OOP using Java (101)</td><td>Applied DBMS (102)</td><td>Soft Skills (107)</td><td colspan="2">Lab: OOP using Java (104)</td></tr>
+          <tr><th scope="row">Wednesday</th><td>COA (103)</td><td>Client-Side Web Dev (105)</td><td>Organizational Behaviour (108)</td><td>Python (106)</td><td colspan="2">Lab: Applied DBMS (102)</td></tr>
+          <tr><th scope="row">Thursday</th><td>Applied DBMS (102)</td><td>COA (103)</td><td>OOP using Java (101)</td><td>Open Course (109)</td><td colspan="2">Lab: Python Programming (106)</td></tr>
+          <tr><th scope="row">Friday</th><td>Client-Side Web Dev (105)</td><td>Soft Skills (107)</td><td colspan="2">Lab: OOP using Java (104)</td><td>Organizational Behaviour (108)</td><td>Library</td></tr>
+          <tr><th scope="row">Saturday</th><td colspan="2">Seminar / Guest Lecture</td><td>Open Course (109)</td><td>Mentoring</td><td colspan="2">Sports &amp; Clubs</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p>The two breaks use <code>rowspan="6"</code> to run through every day; two-hour practicals use <code>colspan="2"</code>. Course names and codes follow the official MCA Semester I structure.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+</body>
+</html>

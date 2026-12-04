@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HTML Assignment 3 · Intermediate · Q7: Create a file upload form where only PDF files are allowed using the accept attribute.">
+  <title>PDF-only file upload · HTML Assignment 3 · Intermediate · Q7</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/exercise.css">
+</head>
+<body>
+  <a class="skip-link" href="#solution">Skip to solution</a>
+  <header class="ex-bar">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../../index.html">Portfolio</a></li><li><a href="../../index.html">Assignments</a></li><li><a href="../index.html">HTML Assignment 3</a></li><li aria-current="page">Intermediate Q7</li></ol></nav>
+    <nav class="pager" aria-label="Exercise navigation"><a href="q06-phone-pattern.html" rel="prev">&larr; Previous</a> <a href="../index.html">All exercises</a> <a href="q08-profession-dropdown.html" rel="next">Next &rarr;</a></nav>
+  </header>
+  <main class="ex-main" id="content">
+    <section class="brief" aria-labelledby="brief-title">
+      <p class="tag">HTML Assignment 3 · Intermediate · Q7</p>
+      <h1 id="brief-title">PDF-only file upload</h1>
+      <figure class="question">
+        <blockquote><p>Create a file upload form where only PDF files are allowed using the accept attribute.</p></blockquote>
+        <figcaption>Question &middot; HTML Assignment 3 (Forms), Intermediate question 7</figcaption>
+      </figure>
+      <ul class="concepts" aria-label="Concepts used"><li><code>accept=&quot;.pdf&quot;</code></li><li><code>type=&quot;file&quot;</code></li></ul>
+    </section>
+    <div id="solution" class="demo" tabindex="-1">
+      <form action="#" method="post" data-demo enctype="multipart/form-data">
+      <label for="pdf">Upload document (PDF only)</label>
+      <input type="file" id="pdf" name="document" accept=".pdf,application/pdf" required>
+      <p><button type="submit">Upload</button></p>
+      </form>
+    </div>
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">How it works</h2>
+      <p><code>accept</code> filters the file chooser to PDF files. It is a hint for the user; servers must still check the file type.</p>
+    </section>
+  </main>
+  <footer class="ex-foot">
+    <p>Client-Side Web Development &middot; MCA Semester I · Course Code 105 &middot; Press <kbd>Ctrl</kbd>+<kbd>U</kbd> to view this page&rsquo;s source.</p>
+  </footer>
+  <script src="../../../assets/js/exercise.js"></script>
+</body>
+</html>
