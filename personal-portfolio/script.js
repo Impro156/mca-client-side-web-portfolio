@@ -13,8 +13,11 @@
   projects.addEventListener('click', e => { const b=e.target.closest('.project-toggle'); if(!b)return; const card=b.closest('.project'), open=card.classList.toggle('open'); b.setAttribute('aria-expanded',open); b.innerHTML=open?'Hide project details <span>−</span>':'View project details <span>＋</span>'; });
   const toast=document.querySelector('.toast'), copy=document.querySelector('#copy-email');
   copy.addEventListener('click', async () => { try { await navigator.clipboard.writeText(d.email); toast.textContent='Email copied to clipboard'; } catch { toast.textContent=d.email; } toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'),2200); });
-  const observer = new IntersectionObserver(entries => entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
-  document.querySelectorAll('.project,.skill-row,.education-item').forEach(el=>{el.setAttribute('data-reveal','');observer.observe(el)});
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+    document.documentElement.classList.add('reveal-enabled');
+    document.querySelectorAll('.project,.skill-row,.education-item').forEach(el=>{el.setAttribute('data-reveal','');observer.observe(el)});
+  }
   const sections=[...document.querySelectorAll('main section[id]')], links=[...nav.querySelectorAll('a')];
   const active = new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash===`#${entry.target.id}`))}}),{rootMargin:'-35% 0px -55%'}); sections.forEach(s=>active.observe(s));
 })();
